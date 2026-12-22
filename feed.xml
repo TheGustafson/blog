@@ -22,7 +22,7 @@
       <title>Crosshair-Bench: Evaluating Frontier Models on an Unseen Game</title>
       <link>https://thegustafson.com/blog/llms-vs-crosshair</link>
       <guid isPermaLink="true">https://thegustafson.com/blog/llms-vs-crosshair</guid>
-      <description>Running a 945-game anchored Elo tournament across 28 frontier, flash, and open-weight LLM configurations and a 114K-parameter AlphaZero network on a newly invented board game.</description>
+      <description>Running a 961-game anchored Elo tournament across 29 frontier, flash, and open-weight LLM configurations and a 114K-parameter AlphaZero network on a newly invented board game.</description>
     </item>
     <item>
       <title>Crosshair: A New Board Game to Showcase Pure AlphaZero Self-Play</title>
