@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[88655,["8500","static/chunks/8500-f62a38ff68ab7f42.js","8655","static/chunks/8655-9fcca55c1a9e6fe8.js","1898","static/chunks/app/benchmark/%5Bslug%5D/page-91f7c8a2645cde7b.js"],"CrosshairModelDetailClient"]
+3:I[90484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"slug":"gpt-6-3-astra-low","initialParticipant":{"slug":"gpt-6-3-astra-low","rank":11,"key":"gpt-6.3-astra@low (raw)","label":"gpt-6.3-astra@low","rawLabel":"gpt-6.3-astra@low","actorType":"llm","provider":"OpenAI","tier":"flagship","promptMode":"raw","reasoningEffort":"low","elo":1198.1,"games":50,"wins":19,"losses":31,"winRate":0.38,"vsUct50":{"wins":1,"losses":3},"vsAz1":{"wins":2,"losses":2},"vsAz400":{"wins":0,"losses":4},"vsAz4000":{"wins":0,"losses":4},"top1Rate":0.4252,"top3Rate":0.7021,"policyTop1Rate":0.3958,"mwpl":0.0538,"blunders":108,"blunderRate":0.151,"illegalAttempts":0,"avgLatencyMs":7928.3,"avgTokensPerTurn":1082.7,"avgReasoningTokensPerTurn":73.3,"totalCostUsd":11.23127,"costPerGameUsd":0.22463}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"kYzzk_MvgxNtU_lEn-tYG"}
+5:null

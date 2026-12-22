@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[88655,["8500","static/chunks/8500-f62a38ff68ab7f42.js","8655","static/chunks/8655-9fcca55c1a9e6fe8.js","1898","static/chunks/app/benchmark/%5Bslug%5D/page-91f7c8a2645cde7b.js"],"CrosshairModelDetailClient"]
+3:I[90484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"slug":"mistral-5-flash-low","initialParticipant":{"slug":"mistral-5-flash-low","rank":9,"key":"mistral-5-flash@low (raw)","label":"mistral-5-flash@low","rawLabel":"mistral-5-flash@low","actorType":"llm","provider":"Mistral","tier":"flash","promptMode":"raw","reasoningEffort":"low","elo":1285.6,"games":31,"wins":17,"losses":14,"winRate":0.5484,"vsUct50":{"wins":3,"losses":1},"vsAz1":{"wins":4,"losses":0},"vsAz400":{"wins":0,"losses":4},"vsAz4000":{"wins":0,"losses":4},"top1Rate":0.4688,"top3Rate":0.7183,"policyTop1Rate":0.4065,"mwpl":0.0396,"blunders":50,"blunderRate":0.1075,"illegalAttempts":0,"avgLatencyMs":30190.7,"avgTokensPerTurn":5582.7,"avgReasoningTokensPerTurn":4289.3,"totalCostUsd":0.67488,"costPerGameUsd":0.02177}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"kYzzk_MvgxNtU_lEn-tYG"}
+5:null
