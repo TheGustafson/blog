@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BackgammonGame } from "@/components/game-ai/BackgammonGame";
-import { Chevron } from "@/components/Chevron";
+import { Chevron } from "@/components/ui/Chevron";
 import { GameSourceLinks } from "@/components/game-ai/GameSourceLinks";
 import "./backgammon.css";
 

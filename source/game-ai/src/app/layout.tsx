@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Newsreader } from "next/font/google";
 import Link from "next/link";
-import { FooterQuote } from "@/components/FooterQuote";
-import { MobileMoreMenu } from "@/components/MobileMoreMenu";
-import { SearchPalette } from "@/components/SearchPalette";
+import { FooterQuote } from "@/components/chrome/FooterQuote";
+import { MobileMoreMenu } from "@/components/chrome/MobileMoreMenu";
+import { SearchPalette } from "@/components/chrome/SearchPalette";
 import "./globals.css";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";

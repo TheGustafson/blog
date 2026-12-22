@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Chevron } from "@/components/Chevron";
+import { Chevron } from "@/components/ui/Chevron";
 import { CrosshairGame } from "@/components/game-ai/CrosshairGame";
 import { GameSourceLinks } from "@/components/game-ai/GameSourceLinks";
 import "./crosshair.css";
