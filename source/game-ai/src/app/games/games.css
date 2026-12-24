@@ -422,7 +422,8 @@
   width: min(650px, max(380px, calc(100svh - 518px)), 100%);
 }
 
-.games-index-row > :last-child {
+.games-index-row > :last-child,
+.autobattle-showcase-row > :last-child {
   justify-self: center;
 }
 
@@ -576,7 +577,8 @@
 }
 
 @media (max-width: 767px) {
-  .games-index-row > :last-child {
+  .games-index-row > :last-child,
+  .autobattle-showcase-row > :last-child {
     margin-top: 1rem;
   }
 }

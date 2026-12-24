@@ -4,12 +4,14 @@ import Image from "next/image";
 import { RektCycle } from "@/components/game-ai/RektCycle";
 
 const GAMES_ARE_PUBLIC = process.env.PUBLISH_GAME_AI === "1";
+const SHOW_AUTOBATTLE = process.env.PUBLISH_AUTOBATTLE !== "0";
 const SOURCE_URL =
   "https://github.com/TheGustafson/blog/tree/main/source/game-ai";
 
 export const metadata: Metadata = {
   title: "Game AIs",
-  description: "Playable Rust game engines compiled to WebAssembly.",
+  description:
+    "Playable browser games: Autobattle (a deterministic tactical auto battler) plus seven Rust board-game engines compiled to WebAssembly.",
   robots: GAMES_ARE_PUBLIC
     ? { index: true, follow: true }
     : { index: false, follow: false },
@@ -426,6 +428,265 @@ function GamePreview({ kind }: { kind: (typeof games)[number]["preview"] }) {
   );
 }
 
+function AutobattlePreview() {
+  const redVanguard = [
+    [78, 62],
+    [88, 60],
+    [98, 63],
+    [134, 64],
+    [145, 61],
+    [155, 65],
+  ] as const;
+  const redFlank = [
+    [22, 56],
+    [28, 65],
+  ] as const;
+  const redRanged = [
+    [106, 44],
+    [118, 42],
+    [130, 45],
+  ] as const;
+  const blueFrontline = [
+    [76, 97],
+    [88, 95],
+    [100, 98],
+  ] as const;
+  const blueAssault = [
+    [132, 98],
+    [144, 96],
+    [154, 100],
+  ] as const;
+  const blueFlank = [
+    [190, 102],
+    [198, 93],
+  ] as const;
+  const blueRanged = [
+    [96, 117],
+    [110, 114],
+    [124, 117],
+  ] as const;
+  const towers = [
+    { x: 44, y: 30, color: "#ab5748" },
+    { x: 176, y: 30, color: "#ab5748" },
+    { x: 44, y: 130, color: "#315d85" },
+    { x: 176, y: 130, color: "#315d85" },
+  ] as const;
+
+  return (
+    <svg
+      className="games-index-autobattle block w-[min(21rem,84vw)]"
+      viewBox="0 0 220 160"
+      aria-hidden="true"
+    >
+      <rect
+        x="1"
+        y="1"
+        width="218"
+        height="158"
+        fill="#faf8f1"
+        stroke="#746e63"
+        strokeWidth="1.8"
+      />
+      <rect x="2" y="2" width="216" height="78" fill="#ab5748" fillOpacity="0.06" />
+      <rect x="2" y="80" width="216" height="78" fill="#315d85" fillOpacity="0.06" />
+
+      {[22, 66, 110, 154, 198].map((x) => (
+        <line
+          key={`vx-${x}`}
+          x1={x}
+          y1="2"
+          x2={x}
+          y2="158"
+          stroke="#dfd7c8"
+          strokeWidth="0.65"
+        />
+      ))}
+      {[44, 88, 132, 176].map((x) => (
+        <line
+          key={`flank-${x}`}
+          x1={x}
+          y1="2"
+          x2={x}
+          y2="158"
+          stroke="#cfc6b5"
+          strokeWidth="0.9"
+        />
+      ))}
+      {[20, 40, 60, 100, 120, 140].map((y) => (
+        <line
+          key={`hy-${y}`}
+          x1="2"
+          y1={y}
+          x2="218"
+          y2={y}
+          stroke="#dfd7c8"
+          strokeWidth="0.65"
+        />
+      ))}
+      <line
+        x1="2"
+        y1="80"
+        x2="218"
+        y2="80"
+        stroke="#8c8376"
+        strokeWidth="1.2"
+        strokeDasharray="4 3"
+      />
+
+      {towers.map((tower) => (
+        <g key={`${tower.x}-${tower.y}`}>
+          <rect
+            x={tower.x - 8}
+            y={tower.y - 8}
+            width="16"
+            height="16"
+            fill="#faf8f1"
+            stroke={tower.color}
+            strokeWidth="1.6"
+          />
+          <rect
+            x={tower.x - 4}
+            y={tower.y - 4}
+            width="8"
+            height="8"
+            fill={tower.color}
+          />
+          <circle cx={tower.x} cy={tower.y} r="1.7" fill="#faf8f1" />
+        </g>
+      ))}
+
+      <rect
+        x="104.5"
+        y="18.5"
+        width="11"
+        height="11"
+        fill="#ab5748"
+        stroke="#faf8f1"
+        strokeWidth="1"
+      />
+      <circle cx="110" cy="24" r="2.2" fill="#b47b37" />
+      <rect
+        x="104.5"
+        y="130.5"
+        width="11"
+        height="11"
+        fill="#315d85"
+        stroke="#faf8f1"
+        strokeWidth="1"
+      />
+      <circle cx="110" cy="136" r="2.2" fill="#b47b37" />
+
+      {redVanguard.map(([cx, cy]) => (
+        <circle
+          key={`rv-${cx}-${cy}`}
+          cx={cx}
+          cy={cy}
+          r="4.2"
+          fill="#ab5748"
+          stroke="#faf8f1"
+          strokeWidth="0.9"
+        />
+      ))}
+      {redFlank.map(([cx, cy]) => (
+        <circle
+          key={`rf-${cx}-${cy}`}
+          cx={cx}
+          cy={cy}
+          r="3.4"
+          fill="#ab5748"
+          stroke="#faf8f1"
+          strokeWidth="0.9"
+        />
+      ))}
+      {redRanged.map(([cx, cy]) => (
+        <polygon
+          key={`rr-${cx}-${cy}`}
+          points={`${cx},${cy - 4.4} ${cx + 4.4},${cy} ${cx},${cy + 4.4} ${cx - 4.4},${cy}`}
+          fill="#ab5748"
+          stroke="#faf8f1"
+          strokeWidth="0.9"
+        />
+      ))}
+
+      {blueFrontline.map(([cx, cy]) => (
+        <rect
+          key={`bf-${cx}-${cy}`}
+          x={cx - 4}
+          y={cy - 4}
+          width="8"
+          height="8"
+          fill="#315d85"
+          stroke="#faf8f1"
+          strokeWidth="0.9"
+        />
+      ))}
+      {blueAssault.map(([cx, cy]) => (
+        <circle
+          key={`ba-${cx}-${cy}`}
+          cx={cx}
+          cy={cy}
+          r="4.2"
+          fill="#315d85"
+          stroke="#faf8f1"
+          strokeWidth="0.9"
+        />
+      ))}
+      {blueFlank.map(([cx, cy]) => (
+        <circle
+          key={`bfl-${cx}-${cy}`}
+          cx={cx}
+          cy={cy}
+          r="3.4"
+          fill="#315d85"
+          stroke="#faf8f1"
+          strokeWidth="0.9"
+        />
+      ))}
+      {blueRanged.map(([cx, cy]) => (
+        <polygon
+          key={`br-${cx}-${cy}`}
+          points={`${cx},${cy - 4.4} ${cx + 4.4},${cy} ${cx},${cy + 4.4} ${cx - 4.4},${cy}`}
+          fill="#315d85"
+          stroke="#faf8f1"
+          strokeWidth="0.9"
+        />
+      ))}
+
+      <path
+        d="M 110 130 Q 134 86 118 47"
+        fill="none"
+        stroke="#b47b37"
+        strokeWidth="1.35"
+        strokeDasharray="3.5 2.5"
+      />
+      <circle
+        cx="118"
+        cy="47"
+        r="3.1"
+        fill="none"
+        stroke="#b47b37"
+        strokeWidth="1.2"
+      />
+      <path
+        d="M 106 49 Q 76 74 88 90"
+        fill="none"
+        stroke="#b47b37"
+        strokeWidth="1.2"
+        strokeDasharray="3 2.5"
+      />
+      <circle cx="88" cy="90" r="2.1" fill="#b47b37" />
+      <path
+        d="M 194 89 Q 190 62 176 39"
+        fill="none"
+        stroke="#315d85"
+        strokeOpacity="0.65"
+        strokeWidth="1.15"
+        strokeDasharray="2.5 2.5"
+      />
+    </svg>
+  );
+}
+
 export default function GamesPage() {
   return (
     <div className="mx-auto max-w-6xl px-5 pb-24 pt-14 sm:pt-20">
@@ -434,46 +695,97 @@ export default function GamesPage() {
           Game AIs
         </h1>
         <p className="mt-5 max-w-xl font-[family-name:var(--font-newsreader)] text-xl leading-relaxed text-stone-600">
-          Get <RektCycle /> by AI. Every opponent is a Rust engine compiled to
-          WebAssembly.
+          Get <RektCycle /> by AI. Tactical browser games and classic board
+          engines running locally in your browser.
         </p>
-        {GAMES_ARE_PUBLIC && (
-          <a
-            href={SOURCE_URL}
-            className="mt-5 inline-flex font-mono text-[10px] uppercase tracking-[0.1em] text-stone-500 hover:text-orange-800"
-          >
-            source code ↗
-          </a>
-        )}
       </header>
 
-      <ol className="border-b border-stone-300">
-        {games.map((game) => (
-          <li key={game.href} className="border-t border-stone-300">
-            <Link
-              href={game.href}
-              prefetch={false}
-              className="games-index-row group grid min-h-[19rem] items-center gap-8 py-10 sm:py-14 md:grid-cols-[minmax(0,1fr)_minmax(16rem,0.78fr)]"
-            >
-              <div className="flex h-full flex-col">
-                <div className="font-mono text-[10px] text-stone-500">
-                  {game.number}
-                </div>
-                <h2 className="mt-auto text-4xl font-semibold tracking-[-0.035em] text-stone-900 transition-colors group-hover:text-orange-900 sm:text-6xl">
-                  {game.title}
-                </h2>
-                <p className="mt-3 font-[family-name:var(--font-newsreader)] text-lg text-stone-600">
-                  {game.note}
-                </p>
-                <div className="mt-8 flex items-center gap-4 font-mono text-[10px] uppercase tracking-[0.1em] text-stone-500">
-                  <span className="text-orange-800">play →</span>
-                </div>
+      {SHOW_AUTOBATTLE && (
+        <section
+          aria-labelledby="autobattle-heading"
+          className="border-y border-stone-300"
+        >
+          <a
+            href="/autobattle/"
+            className="autobattle-showcase-row group grid min-h-[17rem] items-center gap-8 py-10 sm:py-14 md:grid-cols-[minmax(0,1fr)_minmax(16rem,0.78fr)]"
+          >
+            <div className="flex h-full flex-col">
+              <div className="font-mono text-[10px] uppercase tracking-[0.1em] text-stone-500">
+                Browser Tactical Autobattler · Deterministic TypeScript Engine
               </div>
-              <GamePreview kind={game.preview} />
-            </Link>
-          </li>
-        ))}
-      </ol>
+              <h2
+                id="autobattle-heading"
+                className="mt-4 text-4xl font-semibold tracking-[-0.035em] text-stone-900 transition-colors group-hover:text-orange-900 sm:text-6xl"
+              >
+                Autobattle
+              </h2>
+              <p className="mt-3 font-[family-name:var(--font-newsreader)] text-lg text-stone-600">
+                40 multiversal units, 8 factions, and 64 techs on a
+                deterministic 44×32 drafting board — with a 20-level progressive
+                campaign, guided tutorial, and solo skirmish.
+              </p>
+              <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-[10px] uppercase tracking-[0.1em] text-stone-500">
+                <span className="text-orange-800">play →</span>
+                <span>20-level campaign · guided tutorial · solo skirmish</span>
+              </div>
+            </div>
+            <AutobattlePreview />
+          </a>
+        </section>
+      )}
+
+      <section
+        aria-labelledby="board-engines-heading"
+        className={SHOW_AUTOBATTLE ? "pt-16" : undefined}
+      >
+        <div className="max-w-2xl pb-8">
+          <div
+            id="board-engines-heading"
+            className="font-mono text-[10px] uppercase tracking-[0.1em] text-stone-500"
+          >
+            Board Game Engines · Rust &amp; WebAssembly
+          </div>
+          <p className="mt-3 max-w-xl font-[family-name:var(--font-newsreader)] text-lg leading-relaxed text-stone-600">
+            Every opponent is a Rust engine compiled to WebAssembly.
+          </p>
+          {GAMES_ARE_PUBLIC && (
+            <a
+              href={SOURCE_URL}
+              className="mt-4 inline-flex font-mono text-[10px] uppercase tracking-[0.1em] text-stone-500 hover:text-orange-800"
+            >
+              source code ↗
+            </a>
+          )}
+        </div>
+
+        <ol className="border-b border-stone-300">
+          {games.map((game) => (
+            <li key={game.href} className="border-t border-stone-300">
+              <Link
+                href={game.href}
+                prefetch={false}
+                className="games-index-row group grid min-h-[19rem] items-center gap-8 py-10 sm:py-14 md:grid-cols-[minmax(0,1fr)_minmax(16rem,0.78fr)]"
+              >
+                <div className="flex h-full flex-col">
+                  <div className="font-mono text-[10px] text-stone-500">
+                    {game.number}
+                  </div>
+                  <h2 className="mt-auto text-4xl font-semibold tracking-[-0.035em] text-stone-900 transition-colors group-hover:text-orange-900 sm:text-6xl">
+                    {game.title}
+                  </h2>
+                  <p className="mt-3 font-[family-name:var(--font-newsreader)] text-lg text-stone-600">
+                    {game.note}
+                  </p>
+                  <div className="mt-8 flex items-center gap-4 font-mono text-[10px] uppercase tracking-[0.1em] text-stone-500">
+                    <span className="text-orange-800">play →</span>
+                  </div>
+                </div>
+                <GamePreview kind={game.preview} />
+              </Link>
+            </li>
+          ))}
+        </ol>
+      </section>
     </div>
   );
 }

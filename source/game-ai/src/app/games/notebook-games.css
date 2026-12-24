@@ -17,7 +17,8 @@
   font: 400 23px/1.3 var(--font-notebook-hand), cursive;
   letter-spacing: 0;
 }
-.notebook-games .games-index-row h2 { font-family: var(--font-notebook-hand), cursive; font-weight: 400; letter-spacing: -.015em; }
+.notebook-games .games-index-row h2,
+.notebook-games .autobattle-showcase-row h2 { font-family: var(--font-notebook-hand), cursive; font-weight: 400; letter-spacing: -.015em; }
 .notebook-games .games-index-row { min-height: 17rem; }
 .notebook-games .games-index-ultimate { background: #c7beb0; border-color: #746e63; }
 .notebook-games .games-index-ultimate span { background: var(--paper); color: #315d85; font-family: var(--font-notebook-hand), cursive; }
