@@ -1033,7 +1033,7 @@ function AutobattlePreview() {
         fontSize="9.5"
         fontFamily="var(--font-notebook-hand), cursive"
       >
-        52×36 drafting board
+        56×36 drafting board
       </text>
     </svg>
   );
@@ -1072,12 +1072,11 @@ export default function GamesPage() {
                 Autobattle
               </h2>
               <p className="mt-3 font-[family-name:var(--font-newsreader)] text-lg leading-relaxed text-stone-600">
-                Draft formations across a 52×36 three-lane battlefield divided
-                by two chasms, contest midfield relays and active towers, and
-                forge two of seven alliances. Features 44 units across 8
-                factions, 72 unit techs, a 20-mission campaign, daily
-                challenges, a 5-stage draft gauntlet, deterministic replays,
-                and a freeform sandbox.
+                Draft formations across a 56×36 three-lane battlefield divided
+                by two water lakes, upgrade five-tier weapon towers, and forge
+                two of seven alliances. Features 44 units across 8 factions, 72
+                unit techs, a 20-mission campaign, daily challenges, a 5-stage
+                draft gauntlet, deterministic replays, and a freeform sandbox.
               </p>
               <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
                 <span className="autobattle-play-cta">
