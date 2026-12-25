@@ -46,6 +46,66 @@
 .notebook-games .games-index-chess span:nth-child(16n+15) { background-color: #ded7c8; }
 
 /* Index previews use exact vector marks and the playable board's Cburnett set. */
+.notebook-games .games-index-autobattle {
+  display: block;
+  width: min(22rem, 84vw);
+  height: auto;
+  aspect-ratio: 240 / 176;
+}
+.notebook-games .autobattle-board-frame {
+  transition: stroke 140ms ease;
+}
+.notebook-games .autobattle-showcase-row:hover .autobattle-board-frame,
+.notebook-games .autobattle-showcase-row:focus-visible .autobattle-board-frame {
+  stroke: #1c1917;
+}
+.notebook-games .autobattle-play-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.25rem;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid #9a5b25;
+  border-radius: 2px;
+  background-color: #f3ead8;
+  color: #7c2d12;
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+.notebook-games .autobattle-showcase-row:hover .autobattle-play-cta,
+.notebook-games .autobattle-showcase-row:focus-visible .autobattle-play-cta {
+  border-color: #7c2d12;
+  background-color: #9a3412;
+  color: #faf8f1;
+}
+.notebook-games .autobattle-play-arrow {
+  display: inline-block;
+  transition: transform 140ms ease;
+}
+.notebook-games .autobattle-showcase-row:hover .autobattle-play-arrow,
+.notebook-games .autobattle-showcase-row:focus-visible .autobattle-play-arrow {
+  transform: translateX(3px);
+}
+@media (pointer: coarse) {
+  .notebook-games .autobattle-play-cta {
+    min-height: 2.75rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .notebook-games .autobattle-board-frame,
+  .notebook-games .autobattle-play-cta,
+  .notebook-games .autobattle-play-arrow {
+    transition: none;
+  }
+  .notebook-games .autobattle-showcase-row:hover .autobattle-play-arrow,
+  .notebook-games .autobattle-showcase-row:focus-visible .autobattle-play-arrow {
+    transform: none;
+  }
+}
 .notebook-games .games-index-ultimate-drawing { display: block; width: min(19rem, 78vw); aspect-ratio: 1; border: 1px solid #746e63; }
 .notebook-games .games-index-chess { grid-template-rows: repeat(8, minmax(0, 1fr)); }
 .notebook-games .games-index-chess > span { min-width: 0; min-height: 0; }

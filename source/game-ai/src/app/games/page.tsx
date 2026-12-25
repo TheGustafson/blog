@@ -11,7 +11,7 @@ const SOURCE_URL =
 export const metadata: Metadata = {
   title: "Game AIs",
   description:
-    "Playable browser games: Autobattle (a deterministic tactical auto battler) plus seven Rust board-game engines compiled to WebAssembly.",
+    "Playable browser games: Autobattle, a deterministic tactical auto battler with 44 units across 8 factions, plus seven Rust board-game engines compiled to WebAssembly.",
   robots: GAMES_ARE_PUBLIC
     ? { index: true, follow: true }
     : { index: false, follow: false },
@@ -429,260 +429,612 @@ function GamePreview({ kind }: { kind: (typeof games)[number]["preview"] }) {
 }
 
 function AutobattlePreview() {
-  const redVanguard = [
-    [78, 62],
-    [88, 60],
-    [98, 63],
-    [134, 64],
-    [145, 61],
-    [155, 65],
-  ] as const;
-  const redFlank = [
-    [22, 56],
-    [28, 65],
-  ] as const;
-  const redRanged = [
-    [106, 44],
-    [118, 42],
-    [130, 45],
-  ] as const;
-  const blueFrontline = [
-    [76, 97],
-    [88, 95],
-    [100, 98],
-  ] as const;
-  const blueAssault = [
-    [132, 98],
-    [144, 96],
-    [154, 100],
-  ] as const;
-  const blueFlank = [
-    [190, 102],
-    [198, 93],
-  ] as const;
-  const blueRanged = [
-    [96, 117],
-    [110, 114],
-    [124, 117],
-  ] as const;
   const towers = [
-    { x: 44, y: 30, color: "#ab5748" },
-    { x: 176, y: 30, color: "#ab5748" },
-    { x: 44, y: 130, color: "#315d85" },
-    { x: 176, y: 130, color: "#315d85" },
+    { x: 46, y: 36, color: "#c73b2c", flagDir: 1 },
+    { x: 194, y: 36, color: "#c73b2c", flagDir: -1 },
+    { x: 46, y: 138, color: "#1f62ad", flagDir: 1 },
+    { x: 194, y: 138, color: "#1f62ad", flagDir: -1 },
+  ] as const;
+
+  const blueKnights = [
+    { x: 68, y: 99 },
+    { x: 83, y: 95 },
+    { x: 98, y: 99 },
+  ] as const;
+
+  const redVanguard = [
+    { x: 70, y: 73 },
+    { x: 85, y: 70 },
+    { x: 100, y: 74 },
+  ] as const;
+
+  const blueArchers = [
+    { x: 105, y: 128 },
+    { x: 118, y: 125 },
+    { x: 131, y: 129 },
+  ] as const;
+
+  const redArchers = [
+    { x: 104, y: 45 },
+    { x: 118, y: 42 },
+    { x: 132, y: 46 },
+  ] as const;
+
+  const airWing = [
+    { x: 195, y: 103, scale: 0.92 },
+    { x: 207, y: 93, scale: 1 },
+    { x: 199, y: 81, scale: 0.96 },
+  ] as const;
+
+  const redDefenders = [
+    { x: 147, y: 58 },
+    { x: 162, y: 63 },
   ] as const;
 
   return (
     <svg
-      className="games-index-autobattle block w-[min(21rem,84vw)]"
-      viewBox="0 0 220 160"
+      className="games-index-autobattle"
+      viewBox="0 0 240 176"
+      width={240}
+      height={176}
       aria-hidden="true"
     >
+      {/* Drafting-table battlefield sheet */}
       <rect
-        x="1"
-        y="1"
-        width="218"
-        height="158"
-        fill="#faf8f1"
-        stroke="#746e63"
-        strokeWidth="1.8"
+        className="autobattle-board-frame"
+        x="8"
+        y="14"
+        width="224"
+        height="146"
+        fill="#f7f3ea"
+        stroke="#57534e"
+        strokeWidth="1.4"
       />
-      <rect x="2" y="2" width="216" height="78" fill="#ab5748" fillOpacity="0.06" />
-      <rect x="2" y="80" width="216" height="78" fill="#315d85" fillOpacity="0.06" />
+      <rect
+        x="10.5"
+        y="16.5"
+        width="219"
+        height="141"
+        fill="none"
+        stroke="#d6cec0"
+        strokeWidth="0.6"
+      />
+      <rect
+        x="9"
+        y="15"
+        width="222"
+        height="72"
+        fill="#c73b2c"
+        fillOpacity="0.045"
+      />
+      <rect
+        x="9"
+        y="87"
+        width="222"
+        height="72"
+        fill="#1f62ad"
+        fillOpacity="0.045"
+      />
 
-      {[22, 66, 110, 154, 198].map((x) => (
+      {/* Quiet graph-paper grid & lane dividers */}
+      {[24, 40, 72, 88, 104, 120, 136, 152, 168, 200, 216].map((x) => (
         <line
           key={`vx-${x}`}
           x1={x}
-          y1="2"
+          y1="15"
           x2={x}
-          y2="158"
+          y2="159"
           stroke="#dfd7c8"
-          strokeWidth="0.65"
+          strokeWidth="0.55"
         />
       ))}
-      {[44, 88, 132, 176].map((x) => (
+      {[56, 184].map((x) => (
         <line
-          key={`flank-${x}`}
+          key={`lane-${x}`}
           x1={x}
-          y1="2"
+          y1="15"
           x2={x}
-          y2="158"
+          y2="159"
           stroke="#cfc6b5"
-          strokeWidth="0.9"
+          strokeWidth="0.8"
         />
       ))}
-      {[20, 40, 60, 100, 120, 140].map((y) => (
+      {[30, 46, 62, 78, 96, 112, 128, 144].map((y) => (
         <line
           key={`hy-${y}`}
-          x1="2"
+          x1="9"
           y1={y}
-          x2="218"
+          x2="231"
           y2={y}
           stroke="#dfd7c8"
-          strokeWidth="0.65"
+          strokeWidth="0.55"
         />
       ))}
+
+      {/* Centerline & drafting registration mark */}
       <line
-        x1="2"
-        y1="80"
-        x2="218"
-        y2="80"
-        stroke="#8c8376"
-        strokeWidth="1.2"
+        x1="9"
+        y1="87"
+        x2="231"
+        y2="87"
+        stroke="#78716c"
+        strokeWidth="1"
         strokeDasharray="4 3"
       />
+      <circle
+        cx="120"
+        cy="87"
+        r="3.2"
+        fill="#f7f3ea"
+        stroke="#78716c"
+        strokeWidth="0.75"
+      />
+      <path
+        d="M 117.5 87 H 122.5 M 120 84.5 V 89.5"
+        stroke="#78716c"
+        strokeWidth="0.65"
+      />
 
+      {/* Subtle cartographic compass hairline in top-left corner */}
+      <g transform="translate(22 30.5)" strokeLinecap="round">
+        <path
+          d="M 0 -7 V 7 M -6 0 H 6"
+          stroke="#8c8376"
+          strokeWidth="0.65"
+        />
+        <polygon
+          points="0,-5.5 1.8,0 0,-1.4 -1.8,0"
+          fill="#b45309"
+          fillOpacity="0.85"
+        />
+        <polygon
+          points="0,5.5 1.5,0 0,1.2 -1.5,0"
+          fill="none"
+          stroke="#8c8376"
+          strokeWidth="0.55"
+        />
+        <text
+          x="0"
+          y="-8.2"
+          textAnchor="middle"
+          fill="#78716c"
+          fontSize="5.2"
+          fontFamily="var(--font-geist-mono), ui-monospace, monospace"
+        >
+          N
+        </text>
+      </g>
+
+      {/* Four Command Tower bastions with crenellations and pennants */}
       {towers.map((tower) => (
-        <g key={`${tower.x}-${tower.y}`}>
-          <rect
-            x={tower.x - 8}
-            y={tower.y - 8}
-            width="16"
-            height="16"
-            fill="#faf8f1"
-            stroke={tower.color}
-            strokeWidth="1.6"
+        <g
+          key={`tower-${tower.x}-${tower.y}`}
+          transform={`translate(${tower.x} ${tower.y})`}
+          strokeLinejoin="round"
+        >
+          <path
+            d="M -8 -6 H -4.8 V -4 H -1.6 V -6 H 1.6 V -4 H 4.8 V -6 H 8 V 8 H -8 Z"
+            fill="#f7f3ea"
+            stroke="#1c1917"
+            strokeWidth="1.15"
           />
           <rect
-            x={tower.x - 4}
-            y={tower.y - 4}
-            width="8"
-            height="8"
+            x="-6"
+            y="-2"
+            width="12"
+            height="8.5"
             fill={tower.color}
+            fillOpacity="0.88"
           />
-          <circle cx={tower.x} cy={tower.y} r="1.7" fill="#faf8f1" />
+          <path
+            d="M -2 6.5 V 2.4 C -2 0.8 2 0.8 2 2.4 V 6.5 Z"
+            fill="#f7f3ea"
+          />
+          <line
+            x1="0"
+            y1="-6"
+            x2="0"
+            y2="-12"
+            stroke="#1c1917"
+            strokeWidth="1"
+          />
+          <path
+            d={`M 0 -11.8 L ${tower.flagDir * 6.5} -9.8 L 0 -7.8 Z`}
+            fill={tower.color}
+            stroke="#1c1917"
+            strokeWidth="0.65"
+          />
         </g>
       ))}
 
-      <rect
-        x="104.5"
-        y="18.5"
-        width="11"
-        height="11"
-        fill="#ab5748"
-        stroke="#faf8f1"
-        strokeWidth="1"
-      />
-      <circle cx="110" cy="24" r="2.2" fill="#b47b37" />
-      <rect
-        x="104.5"
-        y="130.5"
-        width="11"
-        height="11"
-        fill="#315d85"
-        stroke="#faf8f1"
-        strokeWidth="1"
-      />
-      <circle cx="110" cy="136" r="2.2" fill="#b47b37" />
-
-      {redVanguard.map(([cx, cy]) => (
-        <circle
-          key={`rv-${cx}-${cy}`}
-          cx={cx}
-          cy={cy}
-          r="4.2"
-          fill="#ab5748"
-          stroke="#faf8f1"
-          strokeWidth="0.9"
+      {/* Blue rear economic structure (sage pavilion + amber finial) */}
+      <g transform="translate(78 145)" strokeLinejoin="round">
+        <path
+          d="M -8 1 L 0 -6 L 8 1 Z"
+          fill="#2f6f4e"
+          stroke="#1c1917"
+          strokeWidth="1.05"
         />
-      ))}
-      {redFlank.map(([cx, cy]) => (
-        <circle
-          key={`rf-${cx}-${cy}`}
-          cx={cx}
-          cy={cy}
-          r="3.4"
-          fill="#ab5748"
-          stroke="#faf8f1"
-          strokeWidth="0.9"
-        />
-      ))}
-      {redRanged.map(([cx, cy]) => (
-        <polygon
-          key={`rr-${cx}-${cy}`}
-          points={`${cx},${cy - 4.4} ${cx + 4.4},${cy} ${cx},${cy + 4.4} ${cx - 4.4},${cy}`}
-          fill="#ab5748"
-          stroke="#faf8f1"
-          strokeWidth="0.9"
-        />
-      ))}
-
-      {blueFrontline.map(([cx, cy]) => (
         <rect
-          key={`bf-${cx}-${cy}`}
-          x={cx - 4}
-          y={cy - 4}
-          width="8"
-          height="8"
-          fill="#315d85"
-          stroke="#faf8f1"
+          x="-6"
+          y="1"
+          width="12"
+          height="7.5"
+          fill="#f7f3ea"
+          stroke="#1c1917"
+          strokeWidth="1"
+        />
+        <line
+          x1="-2.2"
+          y1="1.5"
+          x2="-2.2"
+          y2="8"
+          stroke="#2f6f4e"
           strokeWidth="0.9"
         />
-      ))}
-      {blueAssault.map(([cx, cy]) => (
-        <circle
-          key={`ba-${cx}-${cy}`}
-          cx={cx}
-          cy={cy}
-          r="4.2"
-          fill="#315d85"
-          stroke="#faf8f1"
+        <line
+          x1="2.2"
+          y1="1.5"
+          x2="2.2"
+          y2="8"
+          stroke="#2f6f4e"
           strokeWidth="0.9"
         />
-      ))}
-      {blueFlank.map(([cx, cy]) => (
-        <circle
-          key={`bfl-${cx}-${cy}`}
-          cx={cx}
-          cy={cy}
-          r="3.4"
-          fill="#315d85"
-          stroke="#faf8f1"
-          strokeWidth="0.9"
-        />
-      ))}
-      {blueRanged.map(([cx, cy]) => (
         <polygon
-          key={`br-${cx}-${cy}`}
-          points={`${cx},${cy - 4.4} ${cx + 4.4},${cy} ${cx},${cy + 4.4} ${cx - 4.4},${cy}`}
-          fill="#315d85"
-          stroke="#faf8f1"
-          strokeWidth="0.9"
+          points="0,-9.8 2.2,-7.6 0,-5.4 -2.2,-7.6"
+          fill="#b45309"
+          stroke="#1c1917"
+          strokeWidth="0.65"
         />
+      </g>
+
+      {/* Red frontline vanguard (horned helms & round shields) */}
+      {redVanguard.map(({ x, y }) => (
+        <g
+          key={`rv-${x}-${y}`}
+          transform={`translate(${x} ${y})`}
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        >
+          <path
+            d="M 4 -2 L 7.2 5.4"
+            stroke="#1c1917"
+            strokeWidth="1.1"
+          />
+          <circle
+            cx="-1.4"
+            cy="1.4"
+            r="4.5"
+            fill="#c73b2c"
+            stroke="#1c1917"
+            strokeWidth="1.05"
+          />
+          <circle cx="-1.4" cy="1.4" r="1.5" fill="#f7f3ea" />
+          <path
+            d="M -3.6 -3.8 C -3.6 -6.2 0.8 -6.2 0.8 -3.8 Z"
+            fill="#c73b2c"
+            stroke="#1c1917"
+            strokeWidth="0.95"
+          />
+          <path
+            d="M -3.5 -4.8 L -5.4 -6.8 M 0.7 -4.8 L 2.6 -6.8"
+            stroke="#1c1917"
+            strokeWidth="0.85"
+          />
+        </g>
       ))}
 
+      {/* Blue frontline knights (heater shields, helms & lances) */}
+      {blueKnights.map(({ x, y }) => (
+        <g
+          key={`bk-${x}-${y}`}
+          transform={`translate(${x} ${y})`}
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        >
+          <path
+            d="M 4.4 4.2 L 6.4 -6.6"
+            stroke="#1c1917"
+            strokeWidth="1.1"
+          />
+          <path
+            d="M -4.4 -2.6 H 2.6 V 1.6 C 2.6 4.4 -0.9 6.2 -0.9 6.2 C -0.9 6.2 -4.4 4.4 -4.4 1.6 Z"
+            fill="#1f62ad"
+            stroke="#1c1917"
+            strokeWidth="1.05"
+          />
+          <path
+            d="M -0.9 -1.5 V 4.4 M -3.1 0.8 H 1.3"
+            stroke="#f7f3ea"
+            strokeWidth="0.9"
+          />
+          <circle
+            cx="-0.9"
+            cy="-5"
+            r="2.2"
+            fill="#f7f3ea"
+            stroke="#1c1917"
+            strokeWidth="0.95"
+          />
+        </g>
+      ))}
+
+      {/* Frontline steel-clash sparks */}
+      <g stroke="#b45309" strokeWidth="1" strokeLinecap="round">
+        <path d="M 75 84 L 78 86 M 78 83 L 76 87" />
+        <path d="M 92 84 L 95 86 M 95 83 L 93 87" />
+      </g>
+
+      {/* Center-right Giant / Apex Colossus silhouette */}
+      <g transform="translate(141 82)" strokeLinejoin="round">
+        <polygon
+          points="-10,-12 10,-12 14,-5 14,7 10,12 -10,12 -14,7 -14,-5"
+          fill="none"
+          stroke="#b45309"
+          strokeWidth="0.85"
+          strokeDasharray="2.5 2"
+        />
+        {/* Legs */}
+        <path
+          d="M -6.5 4 L -8 11.5 H -3.5 L -2.2 5 M 6.5 4 L 8 11.5 H 3.5 L 2.2 5"
+          fill="#1f62ad"
+          stroke="#1c1917"
+          strokeWidth="1.15"
+        />
+        {/* Armored torso & stepped pauldrons */}
+        <path
+          d="M -11 -6 L -7 -9.5 H 7 L 11 -6 L 9.5 4.5 H -9.5 Z"
+          fill="#1f62ad"
+          stroke="#1c1917"
+          strokeWidth="1.2"
+        />
+        {/* Articulated cannon arm */}
+        <path
+          d="M 10 -4.5 L 15 -7.5 L 16.5 -4.8 L 11 -1.5 Z"
+          fill="#f7f3ea"
+          stroke="#1c1917"
+          strokeWidth="1"
+        />
+        {/* Head visor */}
+        <rect
+          x="-3.6"
+          y="-13"
+          width="7.2"
+          height="3.8"
+          fill="#f7f3ea"
+          stroke="#1c1917"
+          strokeWidth="1.05"
+        />
+        <line
+          x1="-1.8"
+          y1="-11.1"
+          x2="1.8"
+          y2="-11.1"
+          stroke="#b45309"
+          strokeWidth="1.2"
+        />
+        {/* Amber reactor core */}
+        <polygon
+          points="0,-5.4 3.4,-2 0,1.4 -3.4,-2"
+          fill="#b45309"
+          stroke="#f7f3ea"
+          strokeWidth="0.75"
+        />
+      </g>
+
+      {/* Red defenders bracing against the Colossus */}
+      {redDefenders.map(({ x, y }) => (
+        <g key={`rd-${x}-${y}`} transform={`translate(${x} ${y})`}>
+          <polygon
+            points="0,-4.6 4.4,0 0,4.6 -4.4,0"
+            fill="#c73b2c"
+            stroke="#1c1917"
+            strokeWidth="1"
+          />
+          <circle cx="0" cy="0" r="1.3" fill="#f7f3ea" />
+        </g>
+      ))}
+
+      {/* Red backline archers */}
+      {redArchers.map(({ x, y }) => (
+        <g
+          key={`ra-${x}-${y}`}
+          transform={`translate(${x} ${y})`}
+          strokeLinecap="round"
+        >
+          <path
+            d="M -4.2 1.8 Q 0 6.2 4.2 1.8"
+            fill="none"
+            stroke="#1c1917"
+            strokeWidth="1.05"
+          />
+          <line
+            x1="0"
+            y1="-0.5"
+            x2="0"
+            y2="5.6"
+            stroke="#c73b2c"
+            strokeWidth="0.95"
+          />
+          <path
+            d="M -3.2 1 L 0 -4.2 L 3.2 1 Z"
+            fill="#c73b2c"
+            stroke="#1c1917"
+            strokeWidth="0.95"
+          />
+        </g>
+      ))}
+
+      {/* Blue backline archers with drawn longbows */}
+      {blueArchers.map(({ x, y }) => (
+        <g
+          key={`ba-${x}-${y}`}
+          transform={`translate(${x} ${y})`}
+          strokeLinecap="round"
+        >
+          <path
+            d="M -4.2 -1.8 Q 0 -6.2 4.2 -1.8"
+            fill="none"
+            stroke="#1c1917"
+            strokeWidth="1.05"
+          />
+          <line
+            x1="0"
+            y1="0.5"
+            x2="0"
+            y2="-5.6"
+            stroke="#1f62ad"
+            strokeWidth="0.95"
+          />
+          <path
+            d="M -3.2 -0.6 L 0 4.4 L 3.2 -0.6 Z"
+            fill="#1f62ad"
+            stroke="#1c1917"
+            strokeWidth="0.95"
+          />
+        </g>
+      ))}
+
+      {/* Blue field mortar / artillery piece */}
+      <g transform="translate(158 136)" strokeLinejoin="round">
+        <path
+          d="M -5 2 L 2.5 -5 L 5.2 -2.2 L -1.8 4.4 Z"
+          fill="#1f62ad"
+          stroke="#1c1917"
+          strokeWidth="1.05"
+        />
+        <circle
+          cx="-3"
+          cy="3.8"
+          r="3.1"
+          fill="#f7f3ea"
+          stroke="#1c1917"
+          strokeWidth="1.05"
+        />
+        <circle cx="-3" cy="3.8" r="0.9" fill="#1c1917" />
+      </g>
+
+      {/* East flank air wing (angled winged silhouettes) */}
+      {airWing.map(({ x, y, scale }) => (
+        <g
+          key={`air-${x}-${y}`}
+          transform={`translate(${x} ${y}) scale(${scale})`}
+          strokeLinejoin="round"
+        >
+          <path
+            d="M 0 -5.4 L 6.4 2.4 L 2 0.8 L 0 4.2 L -2 0.8 L -6.4 2.4 Z"
+            fill="#1f62ad"
+            stroke="#1c1917"
+            strokeWidth="1"
+          />
+          <path
+            d="M -2.5 0 L 0 -2.6 L 2.5 0"
+            fill="none"
+            stroke="#f7f3ea"
+            strokeWidth="0.75"
+          />
+        </g>
+      ))}
+
+      {/* Flanking flight arc aiming at Red's East Command Tower */}
       <path
-        d="M 110 130 Q 134 86 118 47"
+        d="M 200 75 Q 204 58 199 47"
         fill="none"
-        stroke="#b47b37"
-        strokeWidth="1.35"
-        strokeDasharray="3.5 2.5"
-      />
-      <circle
-        cx="118"
-        cy="47"
-        r="3.1"
-        fill="none"
-        stroke="#b47b37"
-        strokeWidth="1.2"
-      />
-      <path
-        d="M 106 49 Q 76 74 88 90"
-        fill="none"
-        stroke="#b47b37"
-        strokeWidth="1.2"
-        strokeDasharray="3 2.5"
-      />
-      <circle cx="88" cy="90" r="2.1" fill="#b47b37" />
-      <path
-        d="M 194 89 Q 190 62 176 39"
-        fill="none"
-        stroke="#315d85"
-        strokeOpacity="0.65"
+        stroke="#1f62ad"
         strokeWidth="1.15"
-        strokeDasharray="2.5 2.5"
+        strokeDasharray="2.5 2.2"
       />
+      <path
+        d="M 196.8 50 L 199 46.2 L 201.8 49.4"
+        fill="none"
+        stroke="#1f62ad"
+        strokeWidth="1.1"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+
+      {/* Curved artillery arc & burst reticle */}
+      <path
+        d="M 161 130 Q 176 80 131 46"
+        fill="none"
+        stroke="#b45309"
+        strokeWidth="1.35"
+        strokeDasharray="3.8 2.4"
+      />
+      <g transform="translate(131 46)" stroke="#b45309" strokeLinecap="round">
+        <circle cx="0" cy="0" r="4.2" fill="none" strokeWidth="1.1" />
+        <path
+          d="M -6.2 0 H -3.8 M 3.8 0 H 6.2 M 0 -6.2 V -3.8 M 0 3.8 V 6.2"
+          strokeWidth="0.95"
+        />
+      </g>
+
+      {/* Secondary archer volley & Red counter-fire arcs */}
+      <path
+        d="M 116 119 Q 108 94 94 78"
+        fill="none"
+        stroke="#b45309"
+        strokeOpacity="0.8"
+        strokeWidth="1"
+        strokeDasharray="2.5 2.2"
+      />
+      <path
+        d="M 105 51 Q 84 68 83 89"
+        fill="none"
+        stroke="#c73b2c"
+        strokeOpacity="0.65"
+        strokeWidth="1"
+        strokeDasharray="2.5 2.4"
+      />
+
+      {/* Restrained handwritten marginalia in clean outer margins */}
+      <text
+        x="217"
+        y="10"
+        textAnchor="middle"
+        fill="#57534e"
+        fontSize="10.5"
+        fontFamily="var(--font-notebook-hand), cursive"
+      >
+        flank!
+      </text>
+      <path
+        d="M 217 11.5 Q 218 16 216 21"
+        fill="none"
+        stroke="#78716c"
+        strokeWidth="0.85"
+        strokeLinecap="round"
+      />
+
+      <text
+        x="78"
+        y="172"
+        textAnchor="middle"
+        fill="#2f6f4e"
+        fontSize="10"
+        fontFamily="var(--font-notebook-hand), cursive"
+      >
+        econ
+      </text>
+      <path
+        d="M 78 164 V 156"
+        fill="none"
+        stroke="#2f6f4e"
+        strokeOpacity="0.7"
+        strokeWidth="0.8"
+        strokeLinecap="round"
+      />
+
+      <text
+        x="231"
+        y="172"
+        textAnchor="end"
+        fill="#78716c"
+        fontSize="9.5"
+        fontFamily="var(--font-notebook-hand), cursive"
+      >
+        52×36 drafting board
+      </text>
     </svg>
   );
 }
@@ -709,24 +1061,34 @@ export default function GamesPage() {
             href="/autobattle/"
             className="autobattle-showcase-row group grid min-h-[17rem] items-center gap-8 py-10 sm:py-14 md:grid-cols-[minmax(0,1fr)_minmax(16rem,0.78fr)]"
           >
-            <div className="flex h-full flex-col">
+            <div className="flex flex-col">
               <div className="font-mono text-[10px] uppercase tracking-[0.1em] text-stone-500">
-                Browser Tactical Autobattler · Deterministic TypeScript Engine
+                Tactical Auto Battler · Deterministic Browser Engine
               </div>
               <h2
                 id="autobattle-heading"
-                className="mt-4 text-4xl font-semibold tracking-[-0.035em] text-stone-900 transition-colors group-hover:text-orange-900 sm:text-6xl"
+                className="mt-3 text-4xl font-semibold tracking-[-0.035em] text-stone-900 transition-colors group-hover:text-orange-900 sm:text-6xl"
               >
                 Autobattle
               </h2>
-              <p className="mt-3 font-[family-name:var(--font-newsreader)] text-lg text-stone-600">
-                40 multiversal units, 8 factions, and 64 techs on a
-                deterministic 44×32 drafting board — with a 20-level progressive
-                campaign, guided tutorial, and solo skirmish.
+              <p className="mt-3 font-[family-name:var(--font-newsreader)] text-lg leading-relaxed text-stone-600">
+                Draft formations across a 52×36 three-lane battlefield divided
+                by two chasms, contest midfield relays and active towers, and
+                forge two of seven alliances. Features 44 units across 8
+                factions, 72 unit techs, a 20-mission campaign, daily
+                challenges, a 5-stage draft gauntlet, deterministic replays,
+                and a freeform sandbox.
               </p>
-              <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-[10px] uppercase tracking-[0.1em] text-stone-500">
-                <span className="text-orange-800">play →</span>
-                <span>20-level campaign · guided tutorial · solo skirmish</span>
+              <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
+                <span className="autobattle-play-cta">
+                  Play Autobattle
+                  <span className="autobattle-play-arrow" aria-hidden="true">
+                    →
+                  </span>
+                </span>
+                <span className="font-mono text-[10px] uppercase tracking-[0.1em] text-stone-500">
+                  guided tutorial · runs locally
+                </span>
               </div>
             </div>
             <AutobattlePreview />
