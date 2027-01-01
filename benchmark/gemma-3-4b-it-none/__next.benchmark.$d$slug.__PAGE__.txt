@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[16751,["8500","static/chunks/8500-f62a38ff68ab7f42.js","9132","static/chunks/9132-5b7fc195ae1b0bc2.js","1898","static/chunks/app/benchmark/%5Bslug%5D/page-9d02cf618b229f10.js"],"CrosshairModelDetailClient"]
+3:I[90484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"slug":"gemma-3-4b-it-none","initialParticipant":{"slug":"gemma-3-4b-it-none","rank":42,"key":"gemma-3-4b-it@none (raw)","label":"gemma-3-4b-it@none","rawLabel":"gemma-3-4b-it@none","actorType":"llm","provider":"Google","tier":"flash","promptMode":"raw","reasoningEffort":"none","elo":698.1,"games":24,"wins":4,"losses":20,"winRate":0.1667,"vsUct50":{"wins":0,"losses":4},"vsAz1":{"wins":0,"losses":4},"vsAz400":{"wins":0,"losses":4},"vsAz4000":{"wins":0,"losses":4},"top1Rate":0.1681,"top3Rate":0.4622,"policyTop1Rate":0.1849,"mwpl":0.0892,"blunders":99,"blunderRate":0.2773,"illegalAttempts":1,"avgLatencyMs":3016.4,"avgTokensPerTurn":1121.9,"avgReasoningTokensPerTurn":0,"totalCostUsd":0.01793,"costPerGameUsd":0.00075}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"rcjnFMtp54uq-ak6XdVgg"}
+5:null

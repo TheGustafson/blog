@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[16751,["8500","static/chunks/8500-f62a38ff68ab7f42.js","9132","static/chunks/9132-5b7fc195ae1b0bc2.js","1898","static/chunks/app/benchmark/%5Bslug%5D/page-9d02cf618b229f10.js"],"CrosshairModelDetailClient"]
+3:I[90484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"slug":"qwen3-30b-a3b-none","initialParticipant":{"slug":"qwen3-30b-a3b-none","rank":37,"key":"qwen3-30b-a3b@none (raw)","label":"qwen3-30b-a3b@none","rawLabel":"qwen3-30b-a3b@none","actorType":"llm","provider":"Qwen","tier":"flash","promptMode":"raw","reasoningEffort":"none","elo":786.1,"games":24,"wins":4,"losses":20,"winRate":0.1667,"vsUct50":{"wins":1,"losses":3},"vsAz1":{"wins":2,"losses":2},"vsAz400":{"wins":0,"losses":4},"vsAz4000":{"wins":0,"losses":4},"top1Rate":0.2321,"top3Rate":0.4556,"policyTop1Rate":0.2407,"mwpl":0.0784,"blunders":103,"blunderRate":0.2951,"illegalAttempts":22,"avgLatencyMs":632,"avgTokensPerTurn":977.4,"avgReasoningTokensPerTurn":0,"totalCostUsd":0.04612,"costPerGameUsd":0.00192}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"rcjnFMtp54uq-ak6XdVgg"}
+5:null
