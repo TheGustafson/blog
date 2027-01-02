@@ -45,19 +45,16 @@
 .notebook-games .games-index-chess span:nth-child(16n+13),
 .notebook-games .games-index-chess span:nth-child(16n+15) { background-color: #ded7c8; }
 
-/* Index previews use exact vector marks and the playable board's Cburnett set. */
-.notebook-games .games-index-autobattle {
+/* The spot illustration uses the same equipped pieces as the game. */
+.notebook-games .autobattle-showcase-row:focus-visible {
+  outline: 2px solid #9a3412;
+  outline-offset: 5px;
+}
+.notebook-games .autobattle-showcase-row .games-index-autobattle {
   display: block;
-  width: min(22rem, 84vw);
+  width: min(100%, 39rem);
   height: auto;
-  aspect-ratio: 240 / 176;
-}
-.notebook-games .autobattle-board-frame {
-  transition: stroke 140ms ease;
-}
-.notebook-games .autobattle-showcase-row:hover .autobattle-board-frame,
-.notebook-games .autobattle-showcase-row:focus-visible .autobattle-board-frame {
-  stroke: #1c1917;
+  margin-top: 0;
 }
 .notebook-games .autobattle-play-cta {
   display: inline-flex;
@@ -96,7 +93,6 @@
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .notebook-games .autobattle-board-frame,
   .notebook-games .autobattle-play-cta,
   .notebook-games .autobattle-play-arrow {
     transition: none;
