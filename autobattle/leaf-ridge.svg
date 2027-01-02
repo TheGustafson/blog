@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none" stroke="#705544" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<title>Basalt pass and its waymarkers</title>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#edbe87" stop-opacity=".1"/>
+    <stop offset=".47" stop-color="#edbe87" stop-opacity=".52"/>
+    <stop offset=".72" stop-color="#efcc90" stop-opacity=".28"/>
+    <stop offset="1" stop-color="#c5aa7d" stop-opacity=".48"/>
+  </linearGradient>
+  <pattern id="cut" width="7" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(31)">
+    <path d="M2 0v9" stroke-width="1.4" opacity=".55"/>
+  </pattern>
+  <pattern id="fine" width="4" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)">
+    <path d="M2 0v9" stroke-width="1" opacity=".48"/>
+  </pattern>
+  <g id="swifts" fill="#705544" stroke-width="1">
+    <path d="M0 6Q12 2 18 7 21-1 35-3 21 2 19 13 11 6 0 6ZM35 24Q43 19 50 22 53 15 61 15 54 18 51 27 46 22 35 24ZM54-12Q61-15 65-12 68-17 77-16 67-16 66-9 61-13 54-12Z"/>
+  </g>
+  <g id="wisp" stroke-width="1.6">
+    <path d="M0 58q12-17 35-13 10-24 26-21 17-33 62-20 22 7 25 33 16-14 31 5 20-4 27 12l39 4Q106 66 0 58Z" fill="#fffcf2"/>
+    <path d="M27 50q13-7 24-1M69 24Q89-4 116 9m7 3q11 4 13 13M161 44q6-2 12 3M215 67h55M-10 69h68m6 0h22M111 74h49"/>
+    <path d="M0 58q12-17 35-13 10-24 26-21-16 8-16 27 18-4 29 5h108Q91 64 0 58" fill="url(#cut)" stroke="none"/>
+  </g>
+  <g id="sun" stroke-width="1.5" stroke="#b47a38">
+    <circle r="51" fill="#f6d594"/>
+    <circle r="58" stroke-dasharray="1 5"/>
+    <circle r="72" stroke-width="16" stroke-dasharray="1.5 17.35" stroke-linecap="butt"/>
+    <circle r="78" stroke-width="30" stroke-dasharray="1 39.84" stroke-linecap="butt"/>
+  </g>
+  <g id="butte">
+    <path fill="#d49067" d="M-145 0l65-32 14-38 13-9 6-45 64-4 12 27 19 4 10 52 32 22 44 18Z"/>
+    <path fill="#f2c387" d="M-145 0l65-32 14-38 13-9 6-45 30-2 5 15-10 35 12-1 3 8 23-3-7 28-33 33Z"/>
+    <path fill="url(#cut)" stroke="none" d="M-17-124l34-4 12 27-1 52-49 36 10-54-8-9 7-35Z"/>
+    <path d="M-44-112l26-2m-28 27 14-3m2-22-5 23m0 5-2 8m44-36 14-1m2 26 23-2m-2 11-2-6m-22 27 31 1m6 19-51 4M-71-44l42-6m-36 10 10-2m-18 18 21-6m36 3 4-8m21-3-2 6M-97-15l13-4"/>
+  </g>
+  <g id="cactus">
+    <path fill="#97a67a" d="M-7 1l-1-34Q-40-33-34-64q7-11 13 0-2 18 13 17l-3-46q10-22 19-1l2 29q12 1 10-22 7-14 15-2 5 39-24 39L10-1"/>
+    <path d="M6-96L7-7m-12-85 2 55m-2 11 2 15m30-71q2 21-12 22m-41 1q0 13 9 15M-14-82l6 4m15 22 7-5M-3-60l-2-5m14 44 5-7m-47-28-5-3m44-19 5-5"/>
+    <path fill="#db7753" d="M-1-100q-20-13-10-15l8 5q-5-16 5-10l1 9q11-9 10 0l-7 12Z"/>
+    <path d="M-24 2l24 1L25-2M-12 7h18"/>
+  </g>
+  <g id="shale">
+    <path fill="#89796e" d="M-77 2l39-43 32-9L9-38l25-5 21 30 49 22Z"/>
+    <path fill="#d8b590" d="M-77 2l39-43 32-9-17 25 3 12L9-38l25-5-24 24-6 14Z"/>
+    <path fill="url(#cut)" stroke="none" d="M-6-50L9-38l-29 25-3-12Zm40 7 21 30 49 22-99-5Z"/>
+    <path d="M-40-26l-16 15m16-8-5 5m95 9L31-19m2 14-8-9m58 29-19-2m-56 4-37-2m38-35 9-9"/>
+  </g>
+  <g id="aloe">
+    <path fill="#869775" d="M-5-9q-19-49-54-68 30 3 47 30l-1-60q15 17 19 60Q25-84 62-96L29-33q22-18 50-18L22-4Z"/>
+    <path fill="#bac18c" d="M-4-7l-65-33q30-4 58 13l-24-42Q-5-45 6-26l27-40-12 50 33-9L21-4Z"/>
+    <path d="M-4-8l-35-20m48 14 11-27m-35-46-3 6 7 4m26 24 4 7 8-7M36-62l20-26M-34-50l-9-13M-38 0l63-4M-1 6l33-4"/>
+    <path fill="#c55f39" d="M-1-100q-24-12-17-24l10 8c-14-18-2-30 4-15 8-24 15-8 8 6q19-9 8 7Z"/>
+  </g>
+</defs>
+<path fill="url(#sky)" stroke="none" d="M0 0h1600v900H0z"/>
+<!-- High desert -->
+<g opacity=".73">
+  <use href="#sun" x="1515" y="158"/>
+  <use href="#wisp" transform="translate(1386 157) scale(.84)"/>
+  <use href="#wisp" transform="translate(-60 115) scale(1.2)"/>
+  <use href="#wisp" x="252" y="290"/>
+  <use href="#wisp" transform="translate(827 186) scale(1.67)"/>
+  <use href="#swifts" x="642" y="251"/>
+  <use href="#swifts" x="69" y="212"/>
+  <use href="#swifts" transform="translate(1562 320) scale(-.86 .86)"/>
+</g>
+<path d="M-8 363l118 58 49-19 44 12 286-92 63 23 52-8 158 59 31-7 62 19 227-89 41 16 56-7 172 62 83-9 86 31 96-45V906H-8Z" fill="#e2c19e"/>
+<path d="M-8 385l140 63 85-20 48 8L496 337l-21 48-25 1-34 48h465l191-109-3 28 24 24-21 28 184 42 288-28 63-44v208H-8" fill="url(#cut)" stroke="none"/>
+<use href="#butte" transform="translate(1226 456) scale(.93)"/>
+<use href="#butte" transform="translate(490 436) scale(-.77 .77)"/>
+<use href="#butte" transform="translate(5 465) scale(1.51)"/>
+<use href="#butte" transform="translate(749 479) scale(1.4)"/>
+<use href="#butte" transform="translate(1591 473) scale(-1.12 1.12)"/>
+<path d="M-7 379l102 43 45-1 52 57 354-60 102 53 389-4 73-39 203 39 161-16 132-58v514H-7Z" fill="#e5b583"/>
+<path d="M-8 409l40 12 72 14 14-2 27 30M158 479l44 5 86-17m25-2 193-25M811 489l213-5 73-31M1550 443l61-27M1550 453l39-16"/>
+<!-- Switchbacks, bridge and weathered red sandstone -->
+<g transform="translate(409 452) scale(.71)"><use href="#cactus"/></g>
+<g transform="translate(772 488) scale(.5)"><use href="#cactus"/></g>
+<path fill="#f3d9a5" d="M-4 443q226 87 566 31l45-17-20 21 29 5-130 23c255 13 498-11 714-34q132-6 410 104v338H-4Z"/>
+<path d="M-10 460q47 19 127 30m-125-17q40 10 77 15m237 23 96-6m-71 14 90-2m-1 7 29-3m628-23 116-16m-29 9 93-2m232 47 110 54"/>
+<use href="#cactus" transform="translate(113 548) scale(.96)"/>
+<path fill="#bd7452" d="M-6 534l76 3 20 13 69-6 57 39 83 30 30 294H-8Z"/>
+<path fill="#ecc28f" d="M-6 519l66-7 39 29 20-5 40 8-32 14-55 6-78-6Z"/>
+<path d="M-7 613l45 7 68-12 47 10 42-12m-197-27 63 5 62-9M18 568l37 5m20 1 12-2M37 586l13 3 42-4m16 25 1 17 48 24"/>
+<path d="M30 560l39 7 18-5-3 42-36 13-14-10Zm91-1 25-9 46 35-47 31-25-12Z" fill="url(#fine)" stroke="none"/>
+<path fill="#b47555" d="M1086 566l45-61 193 7 41-43 90-9 82-33 75-3-6 496h-404Z"/>
+<path fill="#efd09d" d="M1086 566l45-61 193 7 41-43 90-9 82-33 75-3v31l-61 3-77 25-23 31-75 33-193 11Z"/>
+<path d="M1610 468l-69 7-60 32-12 20-47 16m178-62-35 4m18 14-59 18m80 30-151 38-34-12M1570 524l17-2"/>
+<path d="M1474 483l32-9-38 92-51-12Z" fill="url(#cut)"/>
+<g transform="translate(1516 435)">
+  <path fill="#fff2ce" d="M-6 41l-2-111 10-2 6 109-9 7Z"/>
+  <path fill="#d49861" d="M-46-44l17-13 66-4 1 22-69 6ZM-36-28l79-3 15 8-16 12-78 4Z"/>
+  <path d="M-28-45l19-2m6-5 29-2m-3 6 6-1m-54 33 34-2m11-3 14-1M38-25l9 3-9 6M-7 28l18 1m-5-6 5-2"/>
+</g>
+<use href="#cactus" transform="translate(1579 454) scale(-.68 .68)"/>
+<g transform="translate(173 565) rotate(-3.3) scale(1.04 1)">
+  <path fill="#685657" d="M0 0q495 125 944 0l5 20Q478 157 0 18Z"/>
+  <path d="M0 0q495 125 944 0" stroke="#e4c08e" stroke-width="11"/>
+  <path d="M0-51Q504 74 944-51M0-22Q503 104 944-22M0-59v80m80-66v87m77-63v80m80-66v80m77-66v72m79-66v78m79-73v82m80-81v76m78-82v80m80-91v76m74-86v76m83-97v80m77-99v86" stroke-width="4"/>
+</g>
+<!-- Basalt scree and desert blooms -->
+<path fill="#a79a87" d="M-6 642l109 44 37-9 134 107 379 7 172-47 162 24 177-13 110-120 154 41 170-74 111-59v366H-6Z"/>
+<path fill="url(#cut)" d="M-6 642l109 44 37-9 134 107-125-17-93-43Zm1494-40 111-59-27 83-88 48-80 31 45-57Z"/>
+<use href="#shale" transform="translate(39 697)"/>
+<use href="#shale" transform="translate(1514 651) scale(-1.1 1.1)"/>
+<use href="#cactus" transform="translate(5 802) scale(1.55)"/>
+<use href="#cactus" transform="translate(1471 801) scale(1.37)"/>
+<path fill="#dfaa76" d="M-7 788l51-16 235-11 52 56 259 8 295-55 408 12 112-45 54 11 72-52 103-32v245H-7Z"/>
+<path fill="#efd3a7" d="M-6 794l140-29 222 34 316 56 680-59 152-21 69-46 47-4v189H-6Z"/>
+<path d="M-4 835l38-11 80-14m-69-4 87-24 123 22m1082 38 170-39 68-55 32-6m-47 47 52-7"/>
+<use href="#shale" transform="translate(921 840) scale(-1.21 1.21)"/>
+<use href="#shale" transform="translate(235 884) scale(1.04)"/>
+<use href="#shale" transform="translate(1410 885) scale(-1.73 1.73)"/>
+<use href="#aloe" transform="translate(81 872) scale(-1.14 1.14)"/>
+<use href="#aloe" transform="translate(1583 804) scale(1.26)"/>
+<use href="#aloe" transform="translate(1257 930) scale(.82)"/>
+</svg>

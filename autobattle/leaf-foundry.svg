@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none" stroke="#504a41" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<title>The brass works at Canal Street</title>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#bbccce" stop-opacity=".1"/>
+    <stop offset=".47" stop-color="#bbccce" stop-opacity=".52"/>
+    <stop offset=".72" stop-color="#efcc90" stop-opacity=".28"/>
+    <stop offset="1" stop-color="#c5aa7d" stop-opacity=".48"/>
+  </linearGradient>
+  <pattern id="cut" width="7" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(31)">
+    <path d="M2 0v9" stroke-width="1.4" opacity=".55"/>
+  </pattern>
+  <pattern id="fine" width="4" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)">
+    <path d="M2 0v9" stroke-width="1" opacity=".48"/>
+  </pattern>
+  <g id="swifts" fill="#504a41" stroke-width="1">
+    <path d="M0 6Q12 2 18 7 21-1 35-3 21 2 19 13 11 6 0 6ZM35 24Q43 19 50 22 53 15 61 15 54 18 51 27 46 22 35 24ZM54-12Q61-15 65-12 68-17 77-16 67-16 66-9 61-13 54-12Z"/>
+  </g>
+  <g id="wisp" stroke-width="1.6">
+    <path d="M0 58q12-17 35-13 10-24 26-21 17-33 62-20 22 7 25 33 16-14 31 5 20-4 27 12l39 4Q106 66 0 58Z" fill="#fffcf2"/>
+    <path d="M27 50q13-7 24-1M69 24Q89-4 116 9m7 3q11 4 13 13M161 44q6-2 12 3M215 67h55M-10 69h68m6 0h22M111 74h49"/>
+    <path d="M0 58q12-17 35-13 10-24 26-21-16 8-16 27 18-4 29 5h108Q91 64 0 58" fill="url(#cut)" stroke="none"/>
+  </g>
+  <g id="sun" stroke-width="1.5" stroke="#b47a38">
+    <circle r="51" fill="#f6d594"/>
+    <circle r="58" stroke-dasharray="1 5"/>
+    <circle r="72" stroke-width="16" stroke-dasharray="1.5 17.35" stroke-linecap="butt"/>
+    <circle r="78" stroke-width="30" stroke-dasharray="1 39.84" stroke-linecap="butt"/>
+  </g>
+  <pattern id="truss" width="88" height="44" patternUnits="userSpaceOnUse" y="16">
+    <path fill="#dfb481" d="M0 0h8l36 38L80 0h8v44h-7V13L52 44H36L7 13v31H0Z"/>
+  </pattern>
+  <pattern id="arch" width="320" height="192" patternUnits="userSpaceOnUse" y="69">
+    <path fill="#d2b294" d="M-1-2h322v180h-38C275-8 45-8 37 178H-1Z"/>
+    <path d="M32 177C34-22 286-22 288 177M28 177C30-28 290-28 292 177M1 44h47M0 69h26m-4-19h14m-6 34h7m-36 22h16m269-56h36m-33 42h16m-5 18h17m-20 7h9M0 169h37m249 0h36"/>
+    <path fill="url(#cut)" stroke="none" d="M28 177C30-28 290-28 292 177h-10C270 14 59 0 36 177Z"/>
+    <path d="M0 180h67m192 0h61m-310 5h60m185 0h36"/>
+  </pattern>
+  <g id="mill">
+    <path d="M22-77l6-115 18-1 6 119ZM10-198h48v8H10Z" fill="#c98153"/>
+    <path d="M26-157h21m-22 22h23M28-182l1 18m14-17 2 10"/>
+    <path d="M118-61v-69h19v69Zm-5-75h28v9h-28Z" fill="#89938b"/>
+    <path d="M0 0v-84l50-26v26l48-26v26l48-26V0Z" fill="#f1e2bc"/>
+    <path d="M0-84l50-26m0 26 48-26m0 26 48-26" stroke-width="5"/>
+    <path d="M12-40v-25q9-18 18 0v25Zm48 0v-25q9-18 18 0v25Zm48 0v-25q9-18 18 0v25Z" fill="#8a988e"/>
+    <path d="M6-24h132M6-14h68m23 0h18M4-80h135M21-71v32m48-32v32m48-32v32"/>
+  </g>
+  <g id="wheel">
+    <circle r="69" stroke-width="14" stroke-dasharray="17 13.97" stroke-linecap="butt"/>
+    <circle r="64" fill="#be8353"/>
+    <circle r="56" fill="#f3cf8c"/>
+    <circle r="47" fill="url(#cut)"/>
+    <circle r="30" stroke="#815c44" stroke-width="36" stroke-dasharray="7 16.56" stroke-linecap="butt"/>
+    <circle r="16" fill="#e9c586"/><circle r="9" fill="url(#fine)"/>
+  </g>
+  <g id="pipe">
+    <path d="M-43-107H0Q55-107 55-51V0H15v-51q0-17-19-17h-39Z" fill="#bd7f50"/>
+    <path d="M-43-97H0q42 0 42 48v47M-43-92h47m15 7q13 9 16 26" stroke="#ffe2a3" stroke-width="3"/>
+    <path d="M-13-115h13v55h-13ZM6-43h57v11H6Z" fill="#e4ad64"/>
+  </g>
+</defs>
+<path fill="url(#sky)" stroke="none" d="M0 0h1600v900H0z"/>
+<!-- The clockmakers' quarter -->
+<g opacity=".65">
+  <use href="#sun" x="103" y="151"/>
+  <use href="#wisp" transform="translate(-103 126) scale(1.16)"/>
+  <use href="#wisp" transform="translate(1224 159) scale(1.66)"/>
+  <use href="#swifts" x="1459" y="118"/>
+  <use href="#wisp" x="349" y="89"/>
+  <use href="#swifts" x="829" y="128"/>
+</g>
+<g opacity=".62">
+  <use href="#mill" transform="translate(173 394) scale(1.19)"/>
+  <use href="#mill" transform="translate(305 414) scale(.85)"/>
+  <use href="#mill" transform="translate(516 408) scale(-1.32 1.32)"/>
+  <use href="#mill" transform="translate(1114 437) scale(1.23)"/>
+  <use href="#mill" transform="translate(1310 417) scale(-1.01 1.01)"/>
+  <use href="#mill" transform="translate(1491 417) scale(-.81 .81)"/>
+</g>
+<path d="M-5 337l117 40 107-25 503 50 441-21 211 22 230-63v564H-5Z" fill="#b4bbab"/>
+<use href="#mill" transform="translate(-26 472) scale(1.22)"/>
+<use href="#mill" transform="translate(235 476)"/>
+<use href="#mill" transform="translate(1410 469) scale(1.61)"/>
+<path d="M-6 444q205 52 563-41 281 55 534 14 277 68 516 29v463H-6Z" fill="#e6cc9a"/>
+<!-- Clocktower and east water gate -->
+<g transform="translate(82 475)">
+  <path d="M-44 0v-188h88V0Z" fill="#f5e2b8"/>
+  <path d="M18 0v-181h26V0Z" stroke="none" fill="url(#cut)"/>
+  <path d="M-54-187l31-26q16-9 22-41 5 30 19 37l37 30Z" fill="#7f9992"/>
+  <path d="M-1-275v29m0 16-12 37m6 0 6-30 19 29M-35-86h73m-79 50h82M-35-18h14m44-8h11"/>
+  <circle cy="-268" r="5" fill="#c08142"/>
+  <path fill="#cf9052" d="M-53-187H53v8H-53ZM-49-94h98v9h-98Z"/>
+  <circle cy="-137" r="35" fill="#fff9e4"/>
+  <circle cy="-137" r="30" stroke-dasharray="2 13.7" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M-13-149l13 12 18-12" stroke-width="4"/>
+  <circle cy="-137" r="3" fill="#936139"/>
+  <path d="M-27-48v-23q5-11 10 0v23ZM-5-48v-23q5-11 10 0v23ZM17-48v-23q5-11 10 0v23Z" fill="#645346"/>
+</g>
+<path fill="#94b5b3" d="M-8 488l248-3q235 7 419-51 222 22 517 0l433 53v424H-8Z"/>
+<path d="M-5 506l170 9m45 35 152 4m-187 71 124-6m796 48 481-13m-193-106 213-12m-214 23 81-6M427 479l208-18" stroke="#f8edd0" stroke-width="4"/>
+<!-- Locomotive -->
+<g transform="translate(741 367)">
+  <use href="#wisp" transform="translate(-126 -184) scale(-1.18 1.18)"/>
+  <use href="#wisp" transform="translate(113 -165) scale(-.94 .94)"/>
+  <path fill="#7e8d88" d="M-147-5V-97h81v92ZM49-53v-15q-3-12 14-12t14 12V-53ZM105-44l-2-34-8-14v-6h38v6l-6 14-2 34"/>
+  <path fill="#dfb578" d="M-136-84h56v36h-56ZM-154-104h96v10h-96ZM94-103h39v9H94Z"/>
+  <path d="M-108-84v36M105-77h20M-139-20h57M-140-28h17"/>
+  <path fill="#bd764f" d="M-67-58h216v45H-67Z"/>
+  <path d="M-52-53h188M-37-45h29m68 2h81M-40-45h1"/>
+  <path d="M-154-16h316v16h-316ZM-37-58h10v41h-10ZM41-58h9v41h-9ZM128-58h9v41h-9Z" fill="#d6ae69"/>
+  <path d="M163-42h9v16h-9ZM166 0l30 35h-73" fill="#f7e2b8"/>
+  <use href="#wheel" transform="translate(-112 6) scale(.41)"/>
+  <use href="#wheel" transform="translate(-34 6) scale(.41)"/>
+  <use href="#wheel" transform="translate(38 6) scale(.41)"/>
+  <use href="#wheel" transform="translate(111 6) scale(.41)"/>
+  <path d="M-112 6h223" stroke-width="6"/>
+</g>
+<!-- Iron aqueduct -->
+<g transform="translate(0 399)">
+  <path d="M-8 0h1616v15H-8Z" fill="#f0d2a5"/>
+  <path d="M-8 16h1616v44H-8Z" fill="url(#truss)"/>
+  <path d="M-8 60h1616v9H-8Z" fill="#c2824d"/>
+  <path fill="url(#arch)" stroke="none" d="M0 69h1600v192H0Z"/>
+  <path d="M0 84h1600"/>
+</g>
+<path d="M-4 677q147 13 382 71t540 2q190-32 404-10l285-109v271H-4Z" fill="#b49575"/>
+<path d="M-4 677q147 13 382 71t540 2q190-32 404-10l285-109v25l-284 117q-205-9-388 9-339 60-591-13L-4 700Z" fill="#e1c28d"/>
+<path d="M-9 756l136 27m-78-53 77 11m-31 3 20 4m-76 48 110 23m1239-6 144-73 82-23"/>
+<use href="#wheel" transform="translate(34 786) scale(1.34) rotate(22)"/>
+<use href="#wheel" transform="translate(154 860) scale(.7) rotate(30)"/>
+<use href="#wheel" transform="translate(1536 593) scale(1.59)"/>
+<use href="#pipe" transform="translate(23 911)"/>
+<use href="#pipe" transform="translate(1584 887) scale(-1.36 1.36)"/>
+</svg>

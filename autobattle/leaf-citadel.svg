@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none" stroke="#504e5d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<title>Moonrise above the observatory</title>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#afb8d4" stop-opacity=".1"/>
+    <stop offset=".47" stop-color="#afb8d4" stop-opacity=".52"/>
+    <stop offset=".72" stop-color="#efcc90" stop-opacity=".28"/>
+    <stop offset="1" stop-color="#c5aa7d" stop-opacity=".48"/>
+  </linearGradient>
+  <pattern id="cut" width="7" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(31)">
+    <path d="M2 0v9" stroke-width="1.4" opacity=".55"/>
+  </pattern>
+  <pattern id="fine" width="4" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)">
+    <path d="M2 0v9" stroke-width="1" opacity=".48"/>
+  </pattern>
+  <g id="swifts" fill="#504e5d" stroke-width="1">
+    <path d="M0 6Q12 2 18 7 21-1 35-3 21 2 19 13 11 6 0 6ZM35 24Q43 19 50 22 53 15 61 15 54 18 51 27 46 22 35 24ZM54-12Q61-15 65-12 68-17 77-16 67-16 66-9 61-13 54-12Z"/>
+  </g>
+  <g id="wisp" stroke-width="1.6">
+    <path d="M0 58q12-17 35-13 10-24 26-21 17-33 62-20 22 7 25 33 16-14 31 5 20-4 27 12l39 4Q106 66 0 58Z" fill="#fffcf2"/>
+    <path d="M27 50q13-7 24-1M69 24Q89-4 116 9m7 3q11 4 13 13M161 44q6-2 12 3M215 67h55M-10 69h68m6 0h22M111 74h49"/>
+    <path d="M0 58q12-17 35-13 10-24 26-21-16 8-16 27 18-4 29 5h108Q91 64 0 58" fill="url(#cut)" stroke="none"/>
+  </g>
+  <g id="sun" stroke-width="1.5" stroke="#b47a38">
+    <circle r="51" fill="#f6d594"/>
+    <circle r="58" stroke-dasharray="1 5"/>
+    <circle r="72" stroke-width="16" stroke-dasharray="1.5 17.35" stroke-linecap="butt"/>
+    <circle r="78" stroke-width="30" stroke-dasharray="1 39.84" stroke-linecap="butt"/>
+  </g>
+  <g id="star" stroke="#856435" stroke-width="1.35" fill="#dfb960">
+    <path d="M0-14 3-3 10 0 3 3 0 14-3 3-10 0-3-3Z"/>
+  </g>
+  <g id="tower">
+    <path fill="#f3e6cf" d="M-24 0l4-124h40L26 0Z"/>
+    <path fill="url(#cut)" stroke="none" d="M4-124h16L26 0H1Z"/>
+    <path fill="#8c8fb7" d="M-30-124q24-44 29-94 6 55 31 94Z"/>
+    <path d="M-1-213v-24m-1 44-13 65m-1 0 12-26m6-33 7 55m4-39 7 31m-31 43v20m6 0h5m17 10h-6m0 4h10M-9-24h-8"/>
+    <path d="M-1-238q8 4 16-1t19 3l-8 6 8 4q-12-4-18-1t-17 2Z" fill="#c47e66"/>
+    <path fill="#d9b069" d="M-29-125h58v10h-58Zm3 16h52v5h-52Zm2 56h48v5h-48Z"/>
+    <path d="M-5-71v-17l5-9 5 9v17ZM-4-3v-17q5-12 10 0v17Z" fill="#615b79"/>
+  </g>
+  <g id="dome">
+    <path d="M-53-4v-126H52V-4Z" fill="#f6e6c8"/>
+    <path d="M19-6v-115h33V-6Z" stroke="none" fill="url(#fine)"/>
+    <path d="M-61-126q1-56 60-69 58 12 62 69Z" fill="#9794b3"/>
+    <path d="M-1-195v-34m0 35q-35 17-34 64m31-60q-8 28-7 63m9-67q37 19 37 65m-36-58q14 35 11 60"/>
+    <path d="M-62-126H62v9H-62ZM-56-63H56v7H-56Z" fill="#d7b375"/>
+    <use href="#star" y="-215"/>
+    <path d="M-38-75v-26q6-14 13 0v26Zm32 0v-26q6-14 13 0v26Zm32 0v-26q6-14 13 0v26ZM-14-5v-26q13-23 28 0v26Z" fill="#8c8daa"/>
+    <path d="M-30-97v18m30-18v18m32-18v18" stroke="#ffecb3" stroke-width="4"/>
+    <path d="M-43-49h18m-12 5h19m43 27h16m-10-4h14"/>
+  </g>
+  <g id="silverbell">
+    <path d="M0 3Q23-119-18-178M8-72Q-16-95-35-86q6 18 43 23m0-35q18-25 33-18-6 23-34 25M3-41q36-46 56-40Q49-54 3-36M0-14Q-18-67-45-60q9 33 46 51M6-122q-25-20-40-13 8 17 39 20M-3-151q19-24 29-9 0 12-27 16" fill="#89a7a1"/>
+    <path d="M-19-175q-33 2-26 23l-12 11 9-1 6 6 5-8 10-1q-11-18 8-30Z" fill="#f3e6c9"/>
+    <path d="M-36-160q5-32 35-9l4 9-11-1-7 9-4-10-8 7-6-8-6 2Z" fill="#eaebf4"/>
+    <circle cx="-44" cy="-133" r="4" fill="#e5b762"/>
+    <use href="#star" x="37" y="-126"/>
+  </g>
+</defs>
+<path fill="url(#sky)" stroke="none" d="M0 0h1600v900H0z"/>
+<!-- The heavenly spheres -->
+<g opacity=".67">
+  <path d="M0 278Q332-40 734-58M0 284Q332-34 734-52M1600 141Q1044 22 744 232M1600 156Q1044 37 744 247M860-6Q907 273 1265 385t420 61M-9 102Q198 187 215 417" stroke="#9c773b" stroke-width="1.2"/>
+  <path d="M36 231 128 142l45 9 57-53 99 35 111-67m639 183 75-82 106-17 91 68 122-40 34-74 78-34" stroke-dasharray="3 5"/>
+  <use href="#star" x="36" y="231"/><use href="#star" x="128" y="142"/><use href="#star" x="173" y="151"/><use href="#star" x="230" y="98"/>
+  <use href="#star" x="329" y="133"/><use href="#star" x="440" y="66"/>
+  <use href="#star" x="1079" y="249"/><use href="#star" x="1154" y="167"/><use href="#star" x="1260" y="150"/><use href="#star" x="1351" y="218"/>
+  <use href="#star" x="1473" y="178"/><use href="#star" x="1507" y="104"/><use href="#star" x="1585" y="70"/>
+</g>
+<g transform="translate(788 150)">
+  <circle r="111" stroke-dasharray="3 10"/>
+  <circle r="105" stroke-width="1"/>
+  <circle r="78" fill="#fff3ce"/>
+  <path fill="url(#cut)" stroke="none" d="M-60-48C-48 30-7 62 64 44A78 78 0 0 1-60-48Z"/>
+  <use href="#star" x="-116" y="12"/>
+</g>
+<use href="#wisp" transform="translate(254 279) scale(1.8)"/>
+<use href="#wisp" transform="translate(860 174) scale(1.3)"/>
+<use href="#wisp" transform="translate(1125 280)"/>
+<use href="#wisp" transform="translate(-65 249)"/>
+<use href="#wisp" transform="translate(1411 231) scale(1.2)"/>
+<path fill="#c1bfd0" d="M-4 418l165-42 14-27 92-40 148 100 86-31 47-9 117 38 202-14 271-43 49-44 28-10 80 38 47 45 107 18 158-42v548H-4Z"/>
+<path fill="#efece5" d="M140 382l35-33 92-40 67 45-27-5-13 10-33-27-30 28-7-11Zm1000-34 47-42 28-10 80 38 16 16-50-13-6 8-33-22-15 9-3-12-10 14-16-5Z"/>
+<!-- The distant citadel -->
+<g transform="translate(766 498)">
+  <use href="#tower" transform="translate(-152 -29) scale(.72)"/>
+  <use href="#tower" transform="translate(161 -25) scale(.77)"/>
+  <use href="#tower" transform="translate(0 -52) scale(1.26)"/>
+  <use href="#tower" transform="translate(-66 -14) scale(.91)"/>
+  <use href="#tower" transform="translate(78 -18) scale(1.03)"/>
+  <path fill="#f4e5c8" d="M-175-5v-58h21v14h18v-15h16v15h21v-15h18v15h150v-15h13v15h17v-15h25v15h16v-15h27v61Z"/>
+  <use href="#dome" transform="translate(3 -6) scale(.94)"/>
+</g>
+<path d="M-8 467Q108 461 245 481L515 459l48 11 59-1 41-15 33 3 38-14 49 4 36-3 92 17 50 11q238-12 333 2l313-26v468H-8Z" fill="#a4a4b9"/>
+<path d="M470 475l49-4 41 17 140-15 104-14 37 6 77 9m-408 7 37 12 21 78m-12-60 64 84M803 481l-5 103m28-95-6 80m122-83-12 35"/>
+<!-- Moon gate and domed observatory -->
+<use href="#tower" transform="translate(14 507) scale(.91)"/>
+<use href="#tower" transform="translate(86 517) scale(1.38)"/>
+<use href="#tower" transform="translate(152 534) scale(.67)"/>
+<use href="#tower" transform="translate(1484 507) scale(.91)"/>
+<use href="#tower" transform="translate(1599 511) scale(1.17)"/>
+<use href="#dome" transform="translate(1526 516) scale(1.03)"/>
+<path d="M-9 471l53 8 39 29 68-14 42 34 65-12 60 82 130 20 771-9 122-42 52-45 72-20 99-2 53-53v483H-9Z" fill="#c1b7b2"/>
+<path d="M-9 471l53 8 39 29-32-2-20 31 78 148-42-21-76-19Zm1609-21-40 51-42 29-60 115 101-54Z" fill="url(#cut)" stroke="none"/>
+<path d="M20 500l33 6m35 45 29-29 46-9m-52 52 14-22 36-14M10 560l18 5 34 66m-20-54 12 17m1448-69-48 63-48 14m88-26 83-74m-22 32 21-20m-29 44-37 42"/>
+<path d="M-10 586Q135 695 308 544L726 608l339-48 259-31 132 38 64-7 102-35v391H-10Z" fill="#b1bfd0" stroke="none"/>
+<use href="#wisp" transform="translate(370 531) scale(1.66)"/>
+<use href="#wisp" transform="translate(830 539) scale(1.21)"/>
+<use href="#wisp" transform="translate(970 571) scale(1.66)"/>
+<use href="#wisp" transform="translate(-71 536) scale(1.37)"/>
+<use href="#wisp" transform="translate(129 602) scale(1.8)"/>
+<use href="#wisp" transform="translate(1255 529) scale(1.32)"/>
+<use href="#wisp" transform="translate(1432 555) scale(1.67)"/>
+<use href="#swifts" transform="translate(45 678) scale(1.14)"/>
+<use href="#swifts" transform="translate(1553 689) scale(-.76 .76)"/>
+<!-- Herbarium border -->
+<path d="M-6 744q271 80 453 18t491 24q373 112 670-74v198H-6Z" fill="#cacbbf"/>
+<path d="M-4 832q222-39 423-11t546 6 653-14v99H-4Z" fill="#e3d3b4"/>
+<use href="#silverbell" transform="translate(47 930) rotate(-19) scale(1.24)"/>
+<use href="#silverbell" transform="translate(71 954) rotate(24)"/>
+<use href="#silverbell" transform="translate(281 920) rotate(-13) scale(.73)"/>
+<use href="#silverbell" transform="translate(1583 910) rotate(-21) scale(1.06)"/>
+<use href="#silverbell" transform="translate(1412 920) rotate(34) scale(.85)"/>
+</svg>

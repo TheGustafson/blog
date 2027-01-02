@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none" stroke="#625840" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<title>The west mill and the chalk hills</title>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#c3d7c3" stop-opacity=".1"/>
+    <stop offset=".47" stop-color="#c3d7c3" stop-opacity=".52"/>
+    <stop offset=".72" stop-color="#efcc90" stop-opacity=".28"/>
+    <stop offset="1" stop-color="#c5aa7d" stop-opacity=".48"/>
+  </linearGradient>
+  <pattern id="cut" width="7" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(31)">
+    <path d="M2 0v9" stroke-width="1.4" opacity=".55"/>
+  </pattern>
+  <pattern id="fine" width="4" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)">
+    <path d="M2 0v9" stroke-width="1" opacity=".48"/>
+  </pattern>
+  <g id="swifts" fill="#625840" stroke-width="1">
+    <path d="M0 6Q12 2 18 7 21-1 35-3 21 2 19 13 11 6 0 6ZM35 24Q43 19 50 22 53 15 61 15 54 18 51 27 46 22 35 24ZM54-12Q61-15 65-12 68-17 77-16 67-16 66-9 61-13 54-12Z"/>
+  </g>
+  <g id="wisp" stroke-width="1.6">
+    <path d="M0 58q12-17 35-13 10-24 26-21 17-33 62-20 22 7 25 33 16-14 31 5 20-4 27 12l39 4Q106 66 0 58Z" fill="#fffcf2"/>
+    <path d="M27 50q13-7 24-1M69 24Q89-4 116 9m7 3q11 4 13 13M161 44q6-2 12 3M215 67h55M-10 69h68m6 0h22M111 74h49"/>
+    <path d="M0 58q12-17 35-13 10-24 26-21-16 8-16 27 18-4 29 5h108Q91 64 0 58" fill="url(#cut)" stroke="none"/>
+  </g>
+  <g id="sun" stroke-width="1.5" stroke="#b47a38">
+    <circle r="51" fill="#f6d594"/>
+    <circle r="58" stroke-dasharray="1 5"/>
+    <circle r="72" stroke-width="16" stroke-dasharray="1.5 17.35" stroke-linecap="butt"/>
+    <circle r="78" stroke-width="30" stroke-dasharray="1 39.84" stroke-linecap="butt"/>
+  </g>
+  <g id="balloon" fill="#f8efd9">
+    <path d="M-9 23c-30-30-23-66 7-68 25-3 45 31 10 68l-2 8H-6z"/>
+    <path d="M-3 22C-30-21-12-45-2-45 11-44 28-22 2 22Z" fill="#d6865d"/>
+    <path d="M-1-45q-6 21 1 66m-8 2 15-1m-11 9 1 8m7-8-1 8"/>
+    <path fill="#ae8456" d="M-6 39H6l-2 8h-8z"/>
+  </g>
+  <g id="sail" fill="#f7f2df">
+    <path d="M-2 2v-83H1L2 0ZM1-20l20-8-5-53-16 2Z"/>
+    <path stroke-width="1.6" d="M1-28l18-7M1-36l19-7M1-45l18-6M1-54l15-5M1-63l15-4M1-71l13-3M9-80l4 54"/>
+  </g>
+  <g id="tree">
+    <path d="M-1-4v-57l6 8-3 48M-27-3q21-6 41-3" fill="#b48555"/>
+    <path d="M-23-42q-11-18 2-28 1-21 20-20 17-4 19 16 11 2 8 17 10 28-19 29-15 12-30-4Z" fill="#a2b382"/>
+    <path d="M-21-42Q-1-22 22-62l4 5q10 28-19 29-15 12-30-4Z" fill="url(#cut)" stroke="none"/>
+    <path d="M2-18l-16-24m16 9 12-16M1-42v-18m-16 7 3-7m-8 1 5-10m19-3q2-6-4-8"/>
+  </g>
+  <g id="cottage">
+    <path fill="#fff4d9" d="M-35 0v-27l15-23h39l15 23v27Z"/>
+    <path fill="#be6c4a" d="M-41-25l20-28h46l13 28-41 1-17-23-16 23Z"/>
+    <path d="M-18-54q13-1 20 26m4 3 3-1m-12 3V0M13-38l7 10M8-48l3 5M9-18h5v8H9zm12 0h5v8h-5zM-24 0v-16h8V0m-12-25h11" fill="#74624d"/>
+  </g>
+  <g id="hamlet">
+    <use href="#tree" x="-54"/><use href="#cottage" x="-33"/><use href="#tree" x="2" y="5"/><use href="#cottage" x="25" y="6"/>
+  </g>
+  <g id="poppy">
+    <path d="M-5 126Q17 64 0 0m-1 106Q-33 79-32 58q22 4 34 35m4-23q2-22 24-31Q29 62 6 75" fill="#9cad75"/>
+    <path fill="#d67952" d="M0 8q-32 0-24-21 1-7 11-2 7-18 20-7 8-6 15 6 11 17-22 24Z"/>
+    <path d="M-11-15q2 11 12 19m6-24Q-2-16 1 4m14-15L4 4M-20-8l7 8m-2-4 8 6"/>
+    <ellipse rx="6" ry="4" cy="2" fill="#73553e"/>
+  </g>
+  <g id="garden">
+    <path d="M-42 22Q-21 5-22-85-8-77 4-27q24-87 106-87-44 18-63 102Q90-80 143-69l-59 70 64-28 110-63Q235-72 212 0L344 54H-13Z" fill="#aabc83"/>
+    <path d="M20-10q11-48 52-85m-46 89q6-33 46-79M92-30l26-25m-30 17 24-17M135 6q88-57 119-90m-121 83-20 6"/>
+    <use href="#poppy" transform="translate(8 -133) rotate(-13) scale(1.26)"/>
+    <use href="#poppy" transform="translate(110 -101) rotate(23) scale(.9)"/>
+    <use href="#poppy" transform="translate(154 -55) rotate(-10) scale(.83)"/>
+    <use href="#poppy" transform="translate(251 -78) rotate(9) scale(.8)"/>
+  </g>
+</defs>
+<path fill="url(#sky)" stroke="none" d="M0 0h1600v900H0z"/>
+<!-- Sky and the far chalk downs -->
+<g opacity=".64">
+  <use href="#sun" x="104" y="180"/>
+  <use href="#wisp" x="-65" y="151"/>
+  <use href="#wisp" transform="translate(321 168) scale(1.7)"/>
+  <use href="#wisp" x="1010" y="98"/>
+  <use href="#wisp" transform="translate(1360 162) scale(1.4)"/>
+  <use href="#swifts" x="1482" y="123"/>
+  <use href="#swifts" transform="translate(980 275) scale(1.6)"/>
+</g>
+<use href="#balloon" transform="translate(770 220) scale(1.75)"/>
+<use href="#balloon" transform="translate(1540 314) scale(.86)"/>
+<use href="#swifts" transform="translate(18 291) scale(.73)"/>
+<g stroke-width="1.7">
+  <path fill="#c0ceba" d="M-4 337q96 31 144 18 242-58 339 16 190 88 421 17 144-85 311-30 200 46 393 29v527H-4z"/>
+  <path fill="#e5dcac" d="M-8 403q99-32 236 11 152 36 304 3t350 7q215 44 394-13 161-27 332 28v469H-8Z"/>
+  <path d="M7 418q105-42 220 7m25 7 47 8m581-5q230 42 399-14m-848 18q89-32 216-30"/>
+  <use href="#hamlet" transform="translate(819 434) scale(.94)"/>
+  <use href="#hamlet" transform="translate(427 457) scale(.65)"/>
+</g>
+<!-- Mill and riverside village -->
+<path d="M-5 494Q123 470 214 477C432 483 455 438 669 463S1004 467 1258 465Q1473 426 1606 461V910H-5Z" fill="#c4c997"/>
+<path d="M55 500Q164 473 240 479T489 466L392 485Q138 496 55 512Z" fill="url(#fine)" stroke="none"/>
+<use href="#tree" transform="translate(223 476) scale(1.22)"/>
+<g transform="translate(88 381)">
+  <path fill="#fff2cf" d="M-46 117l13-122q32-19 61 0l18 113q-50-7-92 9Z"/>
+  <path fill="url(#cut)" stroke="none" d="M0 106Q21 68 13-7l15 2 18 113Z"/>
+  <path fill="#c87549" d="M-42 1q7-42 42-47 28 11 38 46Q7-12-42 1Z"/>
+  <path d="M-20 107V83q9-17 18-3v24M-27 65h8m2 0h3m18-28h7m-6 6h9M22 84h9m-5 4h10M-30 11h38m8 1 13 2M0-44v-15l25 6-25 5" fill="#9e6548"/>
+  <path d="M-6 49V30q5-8 10 0v19Zm-19 31-2 21m7-65-2 16" fill="#726350"/>
+  <g transform="rotate(34)">
+    <use href="#sail"/><use href="#sail" transform="rotate(90)"/><use href="#sail" transform="rotate(180)"/><use href="#sail" transform="rotate(270)"/>
+  </g>
+  <circle r="8" fill="#db9e54"/><circle r="2"/>
+</g>
+<use href="#tree" transform="translate(1 515) scale(.92)"/>
+<use href="#tree" transform="translate(1477 506) scale(1.45)"/>
+<use href="#tree" transform="translate(1597 504) scale(1.98)"/>
+<use href="#cottage" transform="translate(1532 501) scale(1.67)"/>
+<use href="#tree" transform="translate(1588 519) scale(.75)"/>
+<path d="M-5 517Q102 478 308 504T726 501Q1065 451 1286 503q197 21 320-9v412H-5Z" fill="#d6d495"/>
+<path d="M-5 531q84-28 148-27m-126 39 47-12m1220-15 231 24m-63-17q47 2 158-22"/>
+<!-- River, bridge and flowering banks -->
+<path d="M-6 546Q251 624 640 534T1100 549Q1307 599 1606 514v93Q1303 729 1092 598 872 498 627 610T-6 673Z" fill="#a9cac4"/>
+<path fill="#dbb57d" d="M1464 536l46-8 64 80-72 21Z"/>
+<path d="M1473 548l47-8m-39 18 47-8m-42 22 52-10m-46 22 55-12m-48 27 58-14m-56 24 64-14m-14 28-74-93"/>
+<path fill="#f8eece" d="M1511 504q-86 33 34 68t-249 135l-62 8q383-88 287-129t-20-82"/>
+<path stroke="#fdf8e2" stroke-width="3" d="M-4 589l95 11m-33 3 33 3m-85 31 126 17m-99-22 23 2m201-34q208-12 286-37"/>
+<path d="M-8 678V576q98-26 218 8v85l-43-5q-66-139-139-2Z" fill="#e2d3b3"/>
+<path d="M-8 588q98-26 218 8M17 664q71-155 164-2M58 609l-6-11m7-5 8 13m10-4-5-13m14 11-2-14m11 12v-13m10 13 1-13m8 15 3-14m5 18 6-15m4 19 7-12m4 19 7-11M3 603h35m-18 6h11m-28 9h12m119-19 17-1"/>
+<path fill="url(#cut)" stroke="none" d="M27 663q62-140 140-10l-26 4Q88 569 27 663"/>
+<path fill="#aeb887" d="M-8 655Q52 642 101 669q115-52 268 0t417 0q173-62 419-5 110-78 253-28 57-74 148-58v330H-8Z"/>
+<use href="#tree" transform="translate(529 721) scale(1.75)"/>
+<use href="#tree" transform="translate(594 716) scale(1.19)"/>
+<use href="#tree" transform="translate(491 715) scale(.96)"/>
+<use href="#tree" transform="translate(1167 692) scale(1.51)"/>
+<use href="#tree" transform="translate(1217 702) scale(1.06)"/>
+<path d="M0 700q76-4 159-42m79 16 53-12m-18 9 40-5M5 692l42-6m15-5 38-11m1468-66-58 28m69-23-57 28m-64 21-85 24m136 7q64-68 101-63"/>
+<path fill="#ecddb0" d="M-5 713q105-51 250 22 256 89 595 12 277-93 492-20 164 49 273-60v243H-5Z"/>
+<path fill="url(#cut)" stroke="none" d="M-5 713q105-51 250 22l-32-6Q90 697-6 742M1382 742q147 15 223-75v40q-120 62-223 35"/>
+<use href="#garden" transform="translate(10 864)"/>
+<use href="#garden" transform="translate(1592 879) scale(-1.15 1.15)"/>
+<use href="#garden" transform="translate(340 927) scale(.9)"/>
+<use href="#garden" transform="translate(1330 951) scale(-1.25 1.25)"/>
+</svg>

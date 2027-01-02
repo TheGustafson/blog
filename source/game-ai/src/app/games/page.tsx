@@ -11,7 +11,7 @@ const SOURCE_URL =
 export const metadata: Metadata = {
   title: "Game AIs",
   description:
-    "Playable browser games: Autobattle, a deterministic tactical auto battler with 63 units across 9 factions, plus seven Rust board-game engines compiled to WebAssembly.",
+    "Playable browser games: Autobattle, a deterministic tactical auto battler with 65 units across 9 factions, plus seven Rust board-game engines compiled to WebAssembly.",
   robots: GAMES_ARE_PUBLIC
     ? { index: true, follow: true }
     : { index: false, follow: false },
@@ -1074,7 +1074,7 @@ export default function GamesPage() {
               <p className="mt-3 font-[family-name:var(--font-newsreader)] text-lg leading-relaxed text-stone-600">
                 Draft formations across a 56×36 three-lane battlefield divided
                 by two water lakes, upgrade five-tier weapon towers, and forge
-                two of eight alliances. Features 63 units across 9 factions, 108
+                two of eight alliances. Features 65 units across 9 factions, 112
                 unit techs, a 20-mission campaign, daily challenges, a 5-stage
                 draft gauntlet, deterministic replays, and a freeform sandbox.
               </p>
